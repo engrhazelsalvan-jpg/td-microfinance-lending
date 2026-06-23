@@ -1,0 +1,25 @@
+{
+  "name": "TD Microfinance Business",
+  "short_name": "TD Microfinance",
+  "description": "Loan & cash flow tracker for TD Microfinance Business",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBF6EE",
+  "theme_color": "#C77B5B",
+  "categories": ["finance", "business"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

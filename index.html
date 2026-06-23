@@ -1,0 +1,1955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TD Microfinance Business — Loan Tracker</title>
+<meta name="theme-color" content="#FBE9DF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TD Microfinance">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAjx0lEQVR4nO3deZSfdX3o8c9kkslkIQlZgCQgaxAxBZE0iKggULV6RAvYutXW9mpti9RWvdZCvfZWrsdeqz16a1dau6i9pW6Vaq1LqRbhYlBZq4IKiIRFEtZsk8zcPyCymMz8fjPP8/suz+t1To7nqCQfzczzeT/f5/f7zdDYlk0TAQB0yqzUAwAAgycAAKCDBAAAdJAAAIAOEgAA0EECAAA6SAAAQAcJAADoIAEAAB0kAACggwQAAHSQAACADhIAANBBAgAAOmh26gGAmdlwweuT/dnrznt/sj8bmJmhsS2bJlIPATxWyqXeFrEAeREAkECNC36mBAIMlgCAFln0MycMoB0CABpg0Q+eMICZEQDQJ8s+X6IAeicAYAoWfrkEAeydAIDHsfDrJQjgEQKAzrPwu0sQ0GUCgE6y9Hk8MUDXCAA6wcKnX4KA2gkAqmXp0xQxQI0EAFWx9GmbGKAWAoDiWfqkIgYomQCgSJY+uREDlEYAUAxLn1KIAUojAMiexU+phAA5EwBkydLvz7pz3zHwP3PD+84f+J9ZMjFAbgQAWbH4H5FiqbdFLDxCCJALAUAWurj4a1rwM9XFQBACpCYASKYrS9+in76uhIEYIAUBwMDVvPgt+/bVHAVCgEESAAxMbYvfss9HbVEgBBgEAUDraln8Fn45agkCIUCbBACtKX3xW/j1KD0IhABtEAA0rtTFb+F3R6lBIARokgCgMSUufkufEmNACNAEAcCMlbb4LX32prQYEALMhABg2kpZ/BY+01VKEAgBpkMA0DeLn64RAtRIANCzEha/pU/bSogBIUAvBABTyn3xW/qkknsMCAEmIwCYVK7L39InN7nGgAhgbwQAe2Txw/QIAUohAHgMix+aIQTInQDgR3Jb/pY+tcgtBkQAEQKAsPhhUIQAOREAHWbxQxpCgBwIgI7Kaflb/HRVTiEgArpHAHRMLovf0ofHyiUGhEB3CIAOyWH5W/wwuRxCQAR0gwDoAIsfyiMEaJsAqFzq5W/xw8ykDgERUC8BUKnUiz/C8oempI6ACCFQIwFQodTL3+KHdqQOARFQFwFQmZTL3+KHwUgZAiKgHgKgEhY/dI8QYCYEQAVSLX+LH/KQKgREQNlmpR6AmbH8gVTfj6lfb8TMOAEolMUP7InTAHolAAqUYvlb/FCWFCEgAsriEUBhLH+gFym+bz0SKIsTgEJY/MB0OQ1gT5wAFMDyB2bCaQB74gQgc4P+JrL4oW6DPg1wEpAvJwAZs/yBpg36+9xJQL6cAGTI4gcGwWlAtzkByIzlDwyK04BucwKQkUF+c1j8wKMN8jTASUAenABkwvIHUhrkdcFJQB4EQAYsfyAHIqBbPAJIbFDfBBY/0I9BPRLwOCAdJwAJWf5ArgZ13XASkI4TgAQc+QOl8OLAegmAAXPXD5TII4H6eAQwQJY/UCqPBOojAAbE8gdKJwLq4hHAAAzii9niBwZpEI8EPA5olxOAlln+QI0Gcd1xEtAuAdAiyx+gmQgojwBoieUPdIEIKJcAaIHlD3SJCCiTAGiY5Q90kQgoj3cBNKjtL06LHyhB2+8Q8O6AZjgBaIjlD/CQtq9XTgKaIQAaYPkDPJYIyJ8AmCHLH2DPREDeBMAMWP4AkxMB+RIA02T5A/RGBORJAE
+QIDQ+gEAeycAYAoWfrkEAeydAIDHsfDrJQjgEQKAzrPwu0sQ0GUCgE6y9Hk8MUDXCAA6wcKnX4KA2gkAqmXp0xQxQI0EAFWx9GmbGKAWAoDiWfqkIgYomQCgSJY+uREDlEYAUAxLn1KIAUojAMiexU+phAA5EwBkydLvz7pz3zHwP3PD+84f+J9ZMjFAbgQAWbH4H5FiqbdFLDxCCJALAUAWurj4a1rwM9XFQBACpCYASKYrS9+in76uhIEYIAUBwMDVvPgt+/bVHAVCgEESAAxMbYvfss9HbVEgBBgEAUDraln8Fn45agkCIUCbBACtKX3xW/j1KD0IhABtEAA0rtTFb+F3R6lBIARokgCgMSUufkufEmNACNAEAcCMlbb4LX32prQYEALMhABg2kpZ/BY+01VKEAgBpkMA0DeLn64RAtRIANCzEha/pU/bSogBIUAvBABTyn3xW/qkknsMCAEmIwCYVK7L39InN7nGgAhgbwQAe2Txw/QIAUohAHgMix+aIQTInQDgR3Jb/pY+tcgtBkQAEQKAsPhhUIQAOREAHWbxQxpCgBwIgI7Kaflb/HRVTiEgArpHAHRMLovf0ofHyiUGhEB3CIAOyWH5W/wwuRxCQAR0gwDoAIsfyiMEaJsAqFzq5W/xw8ykDgERUC8BUKnUiz/C8oempI6ACCFQIwFQodTL3+KHdqQOARFQFwFQmZTL3+KHwUgZAiKgHgKgEhY/dI8QYCYEQAVSLX+LH/KQKgREQNlmpR6AmbH8gVTfj6lfb8TMOAEolMUP7InTAHolAAqUYvlb/FCWFCEgAsriEUBhLH+gFym+bz0SKIsTgEJY/MB0OQ1gT5wAFMDyB2bCaQB74gQgc4P+JrL4oW6DPg1wEpAvJwAZs/yBpg36+9xJQL6cAGTI4gcGwWlAtzkByIzlDwyK04BucwKQkUF+c1j8wKMN8jTASUAenABkwvIHUhrkdcFJQB4EQAYsfyAHIqBbPAJIbFDfBBY/0I9BPRLwOCAdJwAJWf5ArgZ13XASkI4TgAQc+QOl8OLAegmAAXPXD5TII4H6eAQwQJY/UCqPBOojAAbE8gdKJwLq4hHAAAzii9niBwZpEI8EPA5olxOAlln+QI0Gcd1xEtAuAdAiyx+gmQgojwBoieUPdIEIKJcAaIHlD3SJCCiTAGiY5Q90kQgoj3cBNKjtL06LHyhB2+8Q8O6AZjgBaIjlD/CQtq9XTgKaIQAaYPkDPJYIyJ8AmCHLH2DPREDeBMAMWP4AkxMB+RIA02T5A/RGBORJAE">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAALdUlEQVR4nO3dfWxVdx3H8U97b28r5bGlD1AKHc8jWQmIy8ANUJhufwwZKZsGdZkPySIODDPTCMli3JJli7oxdSbTbIswlAlsBMMwQNahQhQhIyJYBAZteWh5qNhJ6e1t/UNv07X34Zzfw/n9zu98Xsn+GTvd79z77pdfz7m9FyAiIiIiIqLIKjC9ABccXL+qT9XXmv/MZj4nEvjg+aAyXL8Yujd8kLIwGa9XjHwoPiD/F4aA82HgEQ/ahYiziWrckTtplyPOJkpxR+ZEdYc8b83T0l/j8MYNClaSXRTCdv4EVYasIlpRKmN3OWwnT0xVxCYDzkdV4K7F7dTJyIZsc8D5yAbuSthOnAQgHnOYI85GNG4Xog79CYiE7GLE2YjEHeawQ7twhuxPVMIO3YIB/zFHOeTB/IYdtqhDtViGrI6rYYdikYC/mBmyd37CDkPU1i+QIQfDlbCtXRjgPWaGrI7XsG2NutD0ArJhzGZ4fTxtfZGXdd9lDNkeYZzWVk1oxmyXME5ra76zvDwoDNkcL9PahkltxYRmzPbz8vjbMKmNB82YwyMMURv9KyLfyTNke+Xbgpjafhib0Iw53PI9P6YmtZGgGbMbbIo68KAZs1tsizrQoBmzm2yKOrCgGbPbbIk6kKAZczTYELX2oBlztJiO2uiNFcbsJpPPq9agc303Mma35Xp+dU5pbUEzZjIRtZagTd/Pp3DQ0Unge2hO52gJ+vlWHjS3GjRYkFsPpUEzZsomqKiNvx6aSCVlQXM6Uz5BTGklQTNm8kp31NxykFOkg+Z0Jr90TmltE5oxUy66+pAKmncESQeZroSD5laDZOnYevCHQnKKUNCczqSK6inNCU1OURo0pzOJUNmN76B5ZYOC5Lc3ZROa05lkqOrHV9CczmSCn+6UTGhOZ1JBRUeeg+Z0JpO89ic9oTmdSSXZnuKK1uHbldZmvPTNr5j632u1fstOJEo+BgBofHMz9r/xWqD//3hREeJFCcQTCRQPK8WIMWUYUVaOkeUVqKidhKpJt6GidiKKEsWBrisInoLmdiNcepJJ9CSTwH8+RGfHdVy90DLkvymMxVAzbSam1M/BlDnzUDtjFgoKjH/mT04H16/qy/fJAFITmtuN8OpNpdB88jiaTx7Hu1s3YXRlFWYvvhdzl9yH0ZVVRtc2b83Tvj6qeSDe+iYAQEfbZTRu3YQXv/EI3nrpeVy92Gp6SULyTuggtxtl1eOx9uXXhY6V2ZM/9dt3UBiLCR37/KMPobPjetY/X7RyFRatXJXxz0T313OX3o/PrV435N8nu28h2dWFG1ev4NrFVjQ3ncCZY0dx6expz1+7N5XC0f2/x/uN+7BgWQMWP/wlFBXbs9fOt+0Q3nJwu2GfokQxihLFGDZyFKpvm4JZCxYCANqbz+HQ797Ckb270ZtKefpavakU/rDjNzj+p/fQsO57mDB9ps6lDyG67eCWIwIqaifhgcfWYvWLr6GmeoaPY69fvojXN6zDkb27NS1OLQYdIWNrauFVL6xCZdQTOlruJN3UxUJQ==">
+<!-- PWA manifest -->
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<style>
+  :root{
+    --cream:#FBF6EE; --card:#FFFDF8; --border:#F0E4D2; --border-soft:#F5EBDC;
+    --ink:#5C4530; --ink-mid:#8A7259; --ink-light:#BBA98D;
+    --terra:#C77B5B; --terra-dark:#7A3A24; --terra-bg:#FBE9DF;
+    --sage:#6F9A56; --sage-dark:#3F5E2C; --sage-bg:#EAF1E1;
+    --blush:#D8748A; --blush-dark:#8C3A4C; --blush-bg:#FBEAEE;
+    --sky:#5C8FB8; --sky-dark:#2C547A; --sky-bg:#E9F1F7;
+    --amber:#D99A2B; --amber-dark:#7A540F; --amber-bg:#FBF0DA;
+    --plum:#8C6FAE; --plum-dark:#4B3868; --plum-bg:#EFE9F6;
+    --radius-sm:10px; --radius-md:16px; --radius-lg:22px;
+    --shadow: 0 2px 14px rgba(140,110,70,0.07);
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0; background:var(--cream);
+    background-image:
+      radial-gradient(circle at 92% 4%, #F4E6D2 0%, transparent 38%),
+      radial-gradient(circle at 4% 90%, #EFE5D9 0%, transparent 42%);
+    font-family:'Quicksand', sans-serif; color:var(--ink); min-height:100vh;
+  }
+  h1,h2,h3,.display{ font-family:'Fraunces', serif; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:22px 20px 60px; }
+
+  header.app{
+    display:flex; align-items:center; justify-content:space-between;
+    background:var(--card); border:1px solid var(--border);
+    border-radius:var(--radius-lg); padding:14px 22px; margin-bottom:14px;
+    box-shadow:var(--shadow); flex-wrap:wrap; gap:14px;
+  }
+  .brand{ display:flex; align-items:center; gap:12px; }
+  .brand .name{ font-family:'Fraunces', serif; font-weight:600; font-size:19px; color:var(--terra-dark); letter-spacing:.2px; line-height:1.15;}
+  .brand .tag{ font-size:11px; color:var(--ink-light); margin-top:1px; }
+
+  nav.tabs{ display:flex; gap:6px; flex-wrap:wrap; }
+  nav.tabs button{
+    font-family:'Quicksand', sans-serif; font-weight:600; font-size:13.5px;
+    border:none; background:transparent; color:var(--ink-mid);
+    padding:9px 16px; border-radius:13px; cursor:pointer;
+    display:flex; align-items:center; gap:6px; transition:background .15s, color .15s;
+  }
+  nav.tabs button:hover{ background:var(--border-soft); }
+  nav.tabs button.active{ background:var(--terra-bg); color:var(--terra-dark); }
+
+  .utility-bar{
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;
+    background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg);
+    padding:10px 18px; margin-bottom:18px; box-shadow:var(--shadow);
+  }
+  #save-status{ display:flex; align-items:center; gap:6px; }
+  .dot{ width:7px; height:7px; border-radius:50%; background:var(--sage); display:inline-block; }
+  .dot.warn{ background:var(--amber); }
+
+  .panel{ display:none; }
+  .panel.active{ display:block; animation:fadeUp .25s ease; }
+  @keyframes fadeUp{ from{ opacity:0; transform:translateY(4px);} to{opacity:1; transform:none;} }
+
+  .card{ background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); padding:20px 22px; box-shadow:var(--shadow); }
+  .grid{ display:grid; gap:14px; }
+  .grid-4{ grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); }
+  .grid-2{ grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); }
+  .grid-3{ grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); }
+
+  .stat{ border-radius:var(--radius-md); padding:16px 18px; border:1px solid var(--border); position:relative; }
+  .stat .lbl{ font-size:12px; font-weight:600; color:var(--ink-mid); display:flex; align-items:center; gap:6px; margin-bottom:8px;}
+  .stat .val{ font-size:23px; font-weight:700; font-family:'Fraunces', serif; }
+
+  .section-title{ display:flex; align-items:center; gap:8px; font-size:15px; font-weight:600; color:var(--ink); margin:0 0 14px; }
+  .row-between{ display:flex; justify-content:space-between; align-items:center; }
+  .muted{ color:var(--ink-mid); }
+  .small{ font-size:12.5px; }
+
+  .pbar{ background:var(--border-soft); border-radius:10px; height:8px; overflow:hidden; margin:8px 0 4px;}
+  .pbar > div{ height:100%; border-radius:10px; }
+  .hbar-track{ background:var(--border-soft); border-radius:8px; height:10px; overflow:hidden; flex:1; }
+  .hbar-fill{ height:100%; border-radius:8px; }
+
+  .badge{ font-size:11.5px; font-weight:700; padding:4px 11px; border-radius:20px; display:inline-flex; align-items:center; gap:4px;}
+  .badge-active{ background:var(--sky-bg); color:var(--sky-dark); }
+  .badge-overdue{ background:var(--blush-bg); color:var(--blush-dark); }
+  .badge-paid{ background:var(--sage-bg); color:var(--sage-dark); }
+  .badge-flat{ background:var(--amber-bg); color:var(--amber-dark); }
+  .badge-dim{ background:var(--plum-bg); color:var(--plum-dark); }
+  .badge-flex{ background:var(--sky-bg); color:var(--sky-dark); }
+  .badge-capz{ background:var(--blush-bg); color:var(--blush-dark); }
+
+  button.cta{
+    font-family:'Quicksand', sans-serif; font-weight:700; font-size:12.5px; border:none;
+    background:var(--terra); color:#FFF7F0; padding:8px 16px; border-radius:13px; cursor:pointer;
+    display:inline-flex; align-items:center; gap:6px; transition:transform .1s, background .15s; white-space:nowrap;
+  }
+  button.cta:hover{ background:var(--terra-dark); }
+  button.cta:active{ transform:scale(.97); }
+  button.cta.ghost{ background:var(--card); color:var(--terra-dark); border:1px solid var(--border); }
+  button.cta.ghost:hover{ background:var(--terra-bg); }
+  button.cta.sage{ background:var(--sage); } button.cta.sage:hover{ background:var(--sage-dark); }
+  button.cta.plum{ background:var(--plum); } button.cta.plum:hover{ background:var(--plum-dark); }
+
+  button.icon-btn{
+    border:none; background:var(--border-soft); color:var(--ink-mid); width:30px; height:30px;
+    border-radius:50%; cursor:pointer; display:flex; align-items:center; justify-content:center; font-size:14px; line-height:1; flex-shrink:0;
+  }
+  button.icon-btn:hover{ background:var(--terra-bg); color:var(--terra-dark); }
+  button.icon-btn.danger:hover{ background:var(--blush-bg); color:var(--blush-dark); }
+
+  input, select{
+    font-family:'Quicksand', sans-serif; border:1px solid var(--border); background:#FFFEFB;
+    border-radius:11px; padding:9px 12px; font-size:13.5px; color:var(--ink); outline:none;
+  }
+  input:focus, select:focus{ border-color:var(--terra); }
+  label.f-lbl{ font-size:12px; font-weight:600; color:var(--ink-mid); display:block; margin-bottom:5px;}
+
+  .item-row{ padding:13px 0; border-bottom:1px solid var(--border-soft); }
+  .item-row:last-child{ border-bottom:none; }
+
+  .avatar{ width:38px; height:38px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; font-size:13px; flex-shrink:0; }
+  .filter-chip{ font-size:12.5px; font-weight:600; padding:7px 14px; border-radius:12px; border:1px solid var(--border); background:var(--card); color:var(--ink-mid); cursor:pointer; }
+  .filter-chip.active{ background:var(--terra-bg); color:var(--terra-dark); border-color:var(--terra-bg); }
+
+  table{ width:100%; border-collapse:collapse; font-size:13.5px; }
+  table th{ text-align:left; font-size:11.5px; color:var(--ink-light); font-weight:700; text-transform:uppercase; letter-spacing:.04em; padding:0 10px 10px; }
+  table td{ padding:12px 10px; border-top:1px solid var(--border-soft); }
+  table tr:first-child td{ border-top:none; }
+
+  .day-pill{ min-width:54px; text-align:center; padding:8px 6px; border-radius:13px; background:var(--border-soft); }
+  .day-pill .d{ font-size:11px; font-weight:700; color:var(--ink-mid); text-transform:uppercase; }
+  .day-pill .n{ font-size:16px; font-weight:700; font-family:'Fraunces',serif; }
+  .day-pill.today{ background:var(--terra-bg); }
+  .day-pill.today .d, .day-pill.today .n{ color:var(--terra-dark); }
+
+  .empty{ text-align:center; padding:30px 10px; color:var(--ink-light); font-size:13.5px; }
+  ::-webkit-scrollbar{ height:6px; width:6px; }
+  ::-webkit-scrollbar-thumb{ background:var(--border); border-radius:6px; }
+  .toast{
+    position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px);
+    background:var(--sage-dark); color:#F3F8EE; padding:11px 20px; border-radius:30px; font-size:13.5px;
+    font-weight:600; box-shadow:0 6px 20px rgba(0,0,0,.15); opacity:0; transition:all .25s; pointer-events:none; z-index:50; max-width:90vw; text-align:center;
+  }
+  .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
+
+  .inline-form{ background:var(--border-soft); border-radius:var(--radius-md); padding:16px 18px; margin-bottom:16px; display:none; }
+  .inline-form.show{ display:block; }
+  .form-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:12px; margin-bottom:12px; }
+  .form-grid > div{ display:flex; flex-direction:column; }
+  .form-actions{ display:flex; gap:10px; }
+  .split-toggle{ display:flex; gap:8px; margin-bottom:12px; }
+  .actions-cell{ display:flex; gap:6px; }
+  .hint{ font-size:12px; color:var(--ink-mid); margin:6px 0 0; grid-column:1/-1; }
+  .loan-context{ background:var(--border-soft); border-radius:var(--radius-sm); padding:10px 14px; font-size:12.5px; color:var(--ink-mid); margin-bottom:4px; }
+  .history-panel{ display:none; margin-top:10px; border-top:1px dashed var(--border); padding-top:10px; }
+  .history-panel.show{ display:block; }
+
+  /* ── Payment field with paid/not-paid toggle ── */
+  .pay-field-wrap{
+    background:var(--card); border:1px solid var(--border); border-radius:var(--radius-md);
+    padding:14px 16px; display:flex; flex-direction:column; gap:10px;
+  }
+  .pay-field-header{ display:flex; align-items:center; justify-content:space-between; }
+  .pay-field-label{ font-size:12px; font-weight:700; color:var(--ink-mid); }
+  .pay-toggle{ display:flex; gap:4px; }
+  .pay-toggle button{
+    font-family:'Quicksand',sans-serif; font-size:11.5px; font-weight:700;
+    border:1px solid var(--border); background:var(--card); color:var(--ink-mid);
+    padding:5px 12px; border-radius:10px; cursor:pointer; transition:all .15s;
+  }
+  .pay-toggle button.paid-on{
+    background:var(--sage-bg); color:var(--sage-dark); border-color:var(--sage-bg);
+  }
+  .pay-toggle button.notpaid-on{
+    background:var(--blush-bg); color:var(--blush-dark); border-color:var(--blush-bg);
+  }
+  .pay-field-input{ display:flex; align-items:center; gap:8px; }
+  .pay-field-input input{ flex:1; }
+  .pay-field-input input:disabled{
+    background:var(--border-soft); color:var(--ink-light); cursor:not-allowed;
+    border-color:var(--border-soft);
+  }
+  .pay-zero-badge{
+    font-size:11px; font-weight:700; color:var(--blush-dark);
+    background:var(--blush-bg); padding:4px 10px; border-radius:8px; white-space:nowrap;
+  }
+  .pay-field-note{ font-size:11.5px; color:var(--ink-light); line-height:1.4; }
+
+  /* Payment preview box */
+  .pay-preview{
+    background:var(--amber-bg); border:1px solid var(--border); border-radius:var(--radius-sm);
+    padding:10px 14px; font-size:12.5px; color:var(--amber-dark); display:none; margin-top:4px;
+  }
+  .pay-preview.show{ display:block; }
+  .pay-preview strong{ color:var(--terra-dark); }
+
+  #lock-screen{
+    position:fixed; inset:0; z-index:1000; background:var(--cream);
+    background-image:
+      radial-gradient(circle at 92% 4%, #F4E6D2 0%, transparent 38%),
+      radial-gradient(circle at 4% 90%, #EFE5D9 0%, transparent 42%);
+    display:flex; align-items:center; justify-content:center; padding:20px;
+  }
+  #lock-screen.hidden{ display:none; }
+  .lock-card{ background:var(--card); border:1px solid var(--border); border-radius:var(--radius-lg); box-shadow:var(--shadow); padding:32px 30px; max-width:360px; width:100%; text-align:center; }
+  .lock-card svg{ display:block; margin:0 auto 14px; }
+  .lock-card h2{ margin:0 0 4px; font-size:19px; color:var(--terra-dark); }
+  .lock-card p.lock-sub{ margin:0 0 20px; font-size:12.5px; color:var(--ink-mid); }
+  .lock-card input{ width:100%; margin-bottom:10px; text-align:center; font-size:15px; letter-spacing:2px; }
+  .lock-card button.cta{ width:100%; justify-content:center; padding:11px; font-size:13.5px; margin-top:4px; }
+  .lock-error{ color:var(--blush-dark); font-size:12px; font-weight:600; min-height:16px; margin-bottom:8px; }
+  .lock-forgot{ display:block; margin-top:16px; font-size:11.5px; color:var(--ink-light); text-decoration:underline; cursor:pointer; background:none; border:none; }
+  .lock-shake{ animation: shake 0.35s; }
+  @keyframes shake{ 0%,100%{transform:translateX(0);} 25%{transform:translateX(-6px);} 75%{transform:translateX(6px);} }
+  #print-summary{ position:absolute; left:-9999px; top:0; width:800px; font-family:'Quicksand', sans-serif; color:#5C4530; }
+  #print-summary h1{ font-family:'Fraunces',serif; font-size:20px; margin:0 0 4px; }
+  #print-summary p.meta{ font-size:12px; color:#8A7259; margin:0 0 18px; }
+  #print-summary table{ width:100%; border-collapse:collapse; font-size:12px; }
+  #print-summary th{ text-align:left; border-bottom:2px solid #5C4530; padding:6px 8px; }
+  #print-summary td{ padding:6px 8px; border-bottom:1px solid #ddd; }
+  @media print{
+    body *{ visibility:hidden; }
+    #print-summary, #print-summary *{ visibility:visible; }
+    #print-summary{ position:absolute; left:0; top:0; width:100%; }
+  }
+</style>
+</head>
+<body>
+<div id="lock-screen">
+  <div class="lock-card">
+    <svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="32" cy="32" r="30" fill="#FBE9DF" stroke="#C77B5B" stroke-width="2.5"/>
+      <text x="32" y="40" font-family="Fraunces, Georgia, serif" font-size="22" font-weight="700" fill="#7A3A24" text-anchor="middle">TD</text>
+    </svg>
+    <h2 id="lock-title">Welcome back</h2>
+    <p class="lock-sub" id="lock-sub">Enter your password to open TD Microfinance Business.</p>
+    <div class="lock-error" id="lock-error"></div>
+    <input type="password" id="lock-pw" placeholder="Password" autocomplete="off">
+    <input type="password" id="lock-pw-confirm" placeholder="Confirm password" autocomplete="off" style="display:none;">
+    <button class="cta sage" id="lock-submit">Unlock</button>
+    <button class="lock-forgot" id="lock-forgot">Forgot password? Reset app</button>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <header class="app">
+    <div class="brand">
+      <svg width="42" height="42" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="#FBE9DF" stroke="#C77B5B" stroke-width="2.5"/>
+        <circle cx="32" cy="32" r="24" fill="none" stroke="#C77B5B" stroke-width="1" stroke-dasharray="2 3" opacity="0.5"/>
+        <text x="32" y="40" font-family="Fraunces, Georgia, serif" font-size="22" font-weight="700" fill="#7A3A24" text-anchor="middle">TD</text>
+      </svg>
+      <div>
+        <div class="name">TD Microfinance Business</div>
+        <div class="tag">loan &amp; cash flow tracker</div>
+      </div>
+    </div>
+    <nav class="tabs" id="tabs">
+      <button data-tab="dashboard" class="active">🏠 Dashboard</button>
+      <button data-tab="borrowers">👥 Borrowers</button>
+      <button data-tab="loans">📄 Loans</button>
+      <button data-tab="payments">🧾 Payments</button>
+      <button data-tab="cashflow">📊 Cash Flow</button>
+      <button data-tab="summary">📋 Summary</button>
+      <button data-tab="calculator">🧮 Calculator</button>
+    </nav>
+  </header>
+
+  <div class="utility-bar">
+    <span id="save-status" class="small muted"><span class="dot" id="save-dot"></span><span id="save-text">Saved</span></span>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <button class="cta ghost" id="toggle-schedule-mode">🔄 Compounding active</button>
+      <button class="cta ghost" id="export-all">📊 Export all data</button>
+      <button class="cta ghost" id="backup-json">💾 Backup data</button>
+      <label class="cta ghost" style="cursor:pointer;">⬆️ Restore<input type="file" id="restore-input" accept=".json" style="display:none;"></label>
+      <button class="cta ghost" id="change-password">🔒 Change password</button>
+    </div>
+  </div>
+  <p class="small muted" style="margin:-12px 0 18px 4px;" id="schedule-mode-hint"></p>
+
+  <!-- DASHBOARD -->
+  <section class="panel active" id="panel-dashboard">
+    <div class="grid grid-4" style="margin-bottom:14px;" id="capital-cards"></div>
+
+    <div class="card" style="margin-bottom:14px;">
+      <div class="row-between" style="margin-bottom:6px; flex-wrap:wrap; gap:10px;">
+        <p class="section-title" style="margin:0;">🏦 Capital &amp; withdrawals</p>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="cta sage" id="toggle-add-capital">+ Add capital</button>
+          <button class="cta" id="toggle-withdraw">+ Withdraw funds</button>
+          <button class="cta ghost" id="toggle-capital-history">📜 Capital history</button>
+          <button class="cta ghost" id="toggle-withdraw-history">📜 Withdrawal history</button>
+        </div>
+      </div>
+
+      <div class="inline-form" id="add-capital-form">
+        <div class="form-grid">
+          <div><label class="f-lbl">Amount (₱)</label><input id="cap-amount" type="number" placeholder="e.g. 50000"></div>
+          <div><label class="f-lbl">Note (optional)</label><input id="cap-note" placeholder="e.g. Initial fund"></div>
+        </div>
+        <div class="form-actions">
+          <button class="cta sage" id="save-capital"><span id="save-capital-label">Add capital</span></button>
+          <button class="cta ghost" id="cancel-capital">Cancel</button>
+        </div>
+      </div>
+
+      <div class="inline-form" id="withdraw-form">
+        <div class="form-grid">
+          <div><label class="f-lbl">Amount (₱)</label><input id="wd-amount" type="number" placeholder="e.g. 5000"></div>
+          <div><label class="f-lbl">Note (optional)</label><input id="wd-note" placeholder="e.g. Personal use"></div>
+        </div>
+        <div class="form-actions">
+          <button class="cta sage" id="save-withdraw"><span id="save-withdraw-label">Withdraw</span></button>
+          <button class="cta ghost" id="cancel-withdraw">Cancel</button>
+        </div>
+      </div>
+
+      <div class="history-panel" id="capital-history-panel">
+        <p class="small muted" style="margin:0 0 6px; font-weight:700;">Capital history</p>
+        <div id="capital-history-list"></div>
+      </div>
+      <div class="history-panel" id="withdraw-history-panel">
+        <p class="small muted" style="margin:0 0 6px; font-weight:700;">Withdrawal history</p>
+        <div id="withdraw-history-list"></div>
+      </div>
+    </div>
+
+    <div class="grid grid-4" style="margin-bottom:14px;" id="stat-cards"></div>
+    <div class="grid grid-2" style="margin-bottom:14px;">
+      <div class="card">
+        <p class="section-title">⏰ Upcoming payments</p>
+        <div id="upcoming-list"></div>
+      </div>
+      <div class="card">
+        <p class="section-title" style="color:var(--blush-dark);">⚠️ Needs follow-up</p>
+        <div id="overdue-list"></div>
+      </div>
+    </div>
+    <div class="card" style="margin-bottom:14px;">
+      <p class="section-title">📅 This week's collection plan</p>
+      <p class="small muted" style="margin:-6px 0 16px;">Who to follow up with, day by day — so nothing slips through.</p>
+      <div id="week-strip" style="display:flex; gap:10px; overflow-x:auto; padding-bottom:6px; margin-bottom:14px;"></div>
+      <div id="week-detail"></div>
+    </div>
+    <div class="card" id="cap-events-card" style="display:none;">
+      <p class="section-title" style="color:var(--blush-dark);">🔥 Interest capitalized</p>
+      <div id="cap-events-list"></div>
+    </div>
+  </section>
+
+  <!-- BORROWERS -->
+  <section class="panel" id="panel-borrowers">
+    <div class="card">
+      <div class="row-between" style="margin-bottom:16px; flex-wrap:wrap; gap:10px;">
+        <p class="section-title" style="margin:0;">👥 Borrowers</p>
+        <div style="display:flex; gap:8px;">
+          <input id="borrower-search" placeholder="Search by name..." style="width:200px;">
+          <button class="cta" id="toggle-add-borrower">+ Add borrower</button>
+        </div>
+      </div>
+      <div class="inline-form" id="add-borrower-form">
+        <div class="form-grid">
+          <div><label class="f-lbl">Full name</label><input id="nb-name" placeholder="e.g. Pia Lopez"></div>
+          <div><label class="f-lbl">Phone number</label><input id="nb-phone" placeholder="09xx xxx xxxx"></div>
+        </div>
+        <div class="form-actions">
+          <button class="cta sage" id="save-borrower"><span id="save-borrower-label">Save borrower</span></button>
+          <button class="cta ghost" id="cancel-borrower">Cancel</button>
+        </div>
+      </div>
+      <div class="grid grid-2" id="borrower-list"></div>
+    </div>
+  </section>
+
+  <!-- LOANS -->
+  <section class="panel" id="panel-loans">
+    <div class="card">
+      <div class="row-between" style="margin-bottom:16px; flex-wrap:wrap; gap:10px;">
+        <p class="section-title" style="margin:0;">📄 All loans</p>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <div style="display:flex; gap:8px;" id="loan-filters"></div>
+          <button class="cta" id="toggle-add-loan">+ Add loan</button>
+        </div>
+      </div>
+      <div class="inline-form" id="add-loan-form">
+        <div class="form-grid">
+          <div><label class="f-lbl">Borrower</label><select id="nl-borrower"></select></div>
+          <div><label class="f-lbl">Principal (₱)</label><input id="nl-principal" type="number" placeholder="10000"></div>
+          <div><label class="f-lbl">Loan date</label><input id="nl-loandate" type="date"></div>
+          <div><label class="f-lbl">Interest method</label>
+            <select id="nl-interest-type">
+              <option value="Flat">Flat rate</option>
+              <option value="Diminishing">Diminishing balance</option>
+              <option value="Flexible">Flexible (interest-only)</option>
+            </select>
+          </div>
+          <div><label class="f-lbl" id="nl-rate-label">Interest rate per term (%)</label><input id="nl-rate" type="number" placeholder="15"></div>
+          <div id="nl-terms-wrap"><label class="f-lbl">Installments</label><input id="nl-terms" type="number" placeholder="1" value="1"></div>
+          <div><label class="f-lbl">Frequency</label>
+            <select id="nl-frequency"><option value="monthly">Monthly</option><option value="weekly">Weekly</option><option value="daily">Daily</option></select>
+          </div>
+          <p class="hint" id="nl-hint"></p>
+        </div>
+        <div class="form-actions">
+          <button class="cta sage" id="save-loan"><span id="save-loan-label">Save loan</span></button>
+          <button class="cta ghost" id="cancel-loan">Cancel</button>
+        </div>
+      </div>
+
+      <div class="inline-form" id="add-missed-form">
+        <p class="small muted" style="margin:0 0 10px;" id="missed-form-loan-label"></p>
+        <div style="display:flex; gap:8px; margin-bottom:14px; flex-wrap:wrap;">
+          <button class="filter-chip active" id="mi-mode-missed" data-mimode="missed">🔥 Wasn't paid — add to principal</button>
+          <button class="filter-chip" id="mi-mode-paid" data-mimode="paid">✅ Was paid — just late to record</button>
+        </div>
+
+        <!-- MODE: wasn't paid → capitalize into principal (interest only) -->
+        <div id="mi-missed-fields">
+          <div class="form-grid">
+            <div><label class="f-lbl">Interest to add to principal (₱)</label><input id="mi-amount" type="number" placeholder="e.g. 2500"></div>
+            <div><label class="f-lbl">Date</label><input id="mi-date" type="date"></div>
+            <div style="grid-column:1/-1;"><label class="f-lbl">Note (optional)</label><input id="mi-note" placeholder="e.g. Jan–May missed interest"></div>
+          </div>
+          <p class="hint" style="margin:-4px 0 12px;">This rolls the missed interest into the loan principal — the borrower now owes it as part of the base balance going forward.</p>
+        </div>
+
+        <!-- MODE: was paid late → log capital + interest as a backtracked payment -->
+        <div id="mi-paid-fields" style="display:none;">
+          <div class="form-grid">
+            <div><label class="f-lbl">Capital paid (₱)</label><input id="mi-capital-paid" type="number" placeholder="e.g. 5000 — enter 0 if none"></div>
+            <div><label class="f-lbl">Interest paid (₱)</label><input id="mi-interest-paid" type="number" placeholder="e.g. 1500 — enter 0 if none"></div>
+            <div><label class="f-lbl">Payment date</label><input id="mi-date-paid" type="date"></div>
+            <div style="grid-column:1/-1;"><label class="f-lbl">Note (optional)</label><input id="mi-note-paid" placeholder="e.g. Cash collected last month, recording now"></div>
+          </div>
+          <p class="hint" style="margin:-4px 0 12px;">Backfills this as a real payment on the chosen date. Both capital and interest reduce what's owed — enter 0 for whichever wasn't part of this collection.</p>
+        </div>
+
+        <div class="form-actions">
+          <button class="cta sage" id="save-missed"><span id="save-missed-label">Add to principal</span></button>
+          <button class="cta ghost" id="cancel-missed">Cancel</button>
+        </div>
+      </div>
+
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>Loan</th><th>Borrower</th><th>Method</th><th>Principal</th><th>Owed now</th><th>Next due</th><th>Status</th><th></th></tr></thead>
+          <tbody id="loan-rows"></tbody>
+        </table>
+      </div>
+      <p class="small muted" style="margin-top:10px;">For Flexible loans, the 🔥 button has two modes: <strong>Wasn't paid</strong> — rolls missed interest into the principal; <strong>Was paid, late to record</strong> — backfills a real collection of capital and/or interest on the actual payment date.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAYMENTS -->
+  <section class="panel" id="panel-payments">
+    <div class="grid grid-2">
+      <div class="card">
+        <p class="section-title">➕ Log a payment</p>
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div><label class="f-lbl">Loan</label><select id="pay-loan" style="width:100%;"></select></div>
+          <div class="loan-context" id="loan-context"></div>
+          <div>
+            <label class="f-lbl">Payment date</label>
+            <input id="pay-date" type="date" style="width:100%;">
+            <p class="small muted" style="margin:6px 0 0;">Defaults to today — set an earlier date to log a past payment (e.g. backfilling from when the business started).</p>
+          </div>
+          <div class="split-toggle">
+            <button class="filter-chip active" id="split-auto" data-split="auto">Auto split</button>
+            <button class="filter-chip" id="split-manual" data-split="manual">Split manually</button>
+          </div>
+
+          <!-- AUTO MODE -->
+          <div id="auto-amount-wrap">
+            <label class="f-lbl">Amount received (₱)</label>
+            <input id="pay-amount" type="number" placeholder="e.g. 2500 — enter 0 if nothing was paid" style="width:100%;">
+            <p class="small muted" style="margin:6px 0 0;">We'll split this into capital and interest automatically. Enter <strong>0</strong> if no payment was made this period.</p>
+          </div>
+
+          <!-- MANUAL MODE — now with per-field paid/not-paid toggles -->
+          <div id="manual-amount-wrap" style="display:none; flex-direction:column; gap:10px;">
+
+            <!-- Capital field -->
+            <div class="pay-field-wrap" id="cap-field-wrap">
+              <div class="pay-field-header">
+                <span class="pay-field-label">🏦 Capital portion</span>
+                <div class="pay-toggle">
+                  <button id="cap-paid-btn" class="paid-on" onclick="setFieldMode('capital','paid')">✓ Paid</button>
+                  <button id="cap-notpaid-btn" onclick="setFieldMode('capital','notpaid')">✗ Not paid</button>
+                </div>
+              </div>
+              <div class="pay-field-input">
+                <input id="pay-capital" type="number" placeholder="e.g. 1800" style="width:100%;">
+                <span class="pay-zero-badge" id="cap-zero-badge" style="display:none;">₱0 recorded</span>
+              </div>
+              <p class="pay-field-note" id="cap-field-note">Enter how much was paid toward the loan principal.</p>
+            </div>
+
+            <!-- Interest field -->
+            <div class="pay-field-wrap" id="int-field-wrap">
+              <div class="pay-field-header">
+                <span class="pay-field-label">📈 Interest portion</span>
+                <div class="pay-toggle">
+                  <button id="int-paid-btn" class="paid-on" onclick="setFieldMode('interest','paid')">✓ Paid</button>
+                  <button id="int-notpaid-btn" onclick="setFieldMode('interest','notpaid')">✗ Not paid</button>
+                </div>
+              </div>
+              <div class="pay-field-input">
+                <input id="pay-interest" type="number" placeholder="e.g. 700" style="width:100%;">
+                <span class="pay-zero-badge" id="int-zero-badge" style="display:none;">₱0 recorded</span>
+              </div>
+              <p class="pay-field-note" id="int-field-note">Enter how much was paid as interest this period.</p>
+            </div>
+
+            <!-- Live preview -->
+            <div class="pay-preview" id="pay-preview"></div>
+
+          </div>
+
+          <button class="cta sage" id="pay-submit" style="justify-content:center; margin-top:4px;">Record payment</button>
+        </div>
+      </div>
+      <div class="card">
+        <p class="section-title">🧾 Payment history</p>
+        <div id="payment-history" style="max-height:520px; overflow-y:auto;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASH FLOW -->
+  <section class="panel" id="panel-cashflow">
+    <div class="grid grid-3" style="margin-bottom:14px;" id="cashflow-summary"></div>
+    <div class="card">
+      <p class="section-title">📊 Monthly cash flow</p>
+      <p class="small muted" style="margin:-6px 0 16px;">Automatically tallied from payments collected, capital added, loans disbursed, and withdrawals.</p>
+      <div id="cashflow-table"></div>
+    </div>
+  </section>
+
+  <!-- SUMMARY -->
+  <section class="panel" id="panel-summary">
+    <div class="grid grid-4" style="margin-bottom:14px;" id="summary-stats"></div>
+    <div class="card">
+      <div class="row-between" style="margin-bottom:16px; flex-wrap:wrap; gap:10px;">
+        <p class="section-title" style="margin:0;">📋 Borrower &amp; loan summary</p>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <div style="display:flex; gap:8px;" id="summary-filters"></div>
+          <button class="cta ghost" id="summary-export-csv">⬇️ Export CSV</button>
+          <button class="cta ghost" id="summary-export-pdf">🖨️ Export PDF</button>
+        </div>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>Borrower</th><th>Phone</th><th>Loan</th><th>Method</th><th>Principal</th><th>Outstanding</th><th>Status</th></tr></thead>
+          <tbody id="summary-rows"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section class="panel" id="panel-calculator">
+    <div class="grid grid-2">
+      <div class="card">
+        <p class="section-title">🧮 Loan calculator</p>
+        <div style="display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap;">
+          <button class="filter-chip active" data-mode="custom" id="mode-custom">Flat rate</button>
+          <button class="filter-chip" data-mode="dim" id="mode-dim">Diminishing balance</button>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <div><label class="f-lbl">Principal amount (₱)</label><input id="calc-principal" type="number" value="10000" style="width:100%;"></div>
+          <div id="calc-rate-wrap"><label class="f-lbl">Interest rate per term (%)</label><input id="calc-rate" type="number" value="10" style="width:100%;"></div>
+          <div style="display:flex; gap:12px;">
+            <div style="flex:1;"><label class="f-lbl">Number of terms</label><input id="calc-terms" type="number" value="6" style="width:100%;"></div>
+            <div style="flex:1;"><label class="f-lbl">Frequency</label>
+              <select id="calc-freq" style="width:100%;"><option value="monthly">Monthly</option><option value="weekly">Weekly</option><option value="daily">Daily</option></select>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <p class="section-title">💰 Repayment summary</p>
+        <div id="calc-summary" class="grid grid-4" style="margin-bottom:16px;"></div>
+        <p class="small muted" style="margin:0 0 8px;">Repayment schedule</p>
+        <div style="max-height:260px; overflow-y:auto;">
+          <table>
+            <thead><tr><th>#</th><th>Due</th><th>Principal</th><th>Interest</th><th>Installment</th><th>Balance</th></tr></thead>
+            <tbody id="calc-schedule"></tbody>
+          </table>
+        </div>
+        <p class="small muted" style="margin-top:10px;">Note: flexible (interest-only) loans don't have a fixed schedule since capital can be paid anytime — manage those from the Loans and Payments tabs instead.</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+<div class="toast" id="toast"></div>
+<div id="print-summary"></div>
+
+<script>
+const todayBase = new Date();
+const freqDaysMap = { daily:1, weekly:7, monthly:30 };
+function addDays(n){ const d = new Date(todayBase); d.setDate(d.getDate()+n); return d; }
+function fmt(n){ return '₱' + Math.round(n).toLocaleString('en-PH'); }
+function fmtDate(d){ return d.toLocaleDateString('en-PH', { month:'short', day:'numeric' }); }
+function initials(name){ return name.split(' ').map(p=>p[0]).slice(0,2).join('').toUpperCase(); }
+function confirmAction(msg){ return window.confirm(msg); }
+function todayISO(){ return todayBase.toISOString().slice(0,10); }
+function daysSince(dateStr){
+  const d = new Date((dateStr||todayISO())+'T00:00:00');
+  return Math.floor((todayBase - d) / 86400000);
+}
+
+const colorWheel = [
+  {bg:'var(--terra-bg)', fg:'var(--terra-dark)'}, {bg:'var(--sage-bg)', fg:'var(--sage-dark)'},
+  {bg:'var(--sky-bg)', fg:'var(--sky-dark)'}, {bg:'var(--blush-bg)', fg:'var(--blush-dark)'},
+  {bg:'var(--amber-bg)', fg:'var(--amber-dark)'},
+];
+
+let borrowers = [];
+let loans = [];
+let payments = [];
+let capitalizations = [];
+let withdrawals = [];
+let capitalEntries = [];
+let manualAdjustments = [];
+let appSettings = { strictMode: false };
+let borrowerSeq = 0, loanSeq = 0, paySeq = 0, capSeq = 0, witSeq = 0, capEntrySeq = 0, miSeq = 0;
+
+function borrowerName(bid){ return borrowers.find(b=>b.id===bid)?.name || '—'; }
+function loanById(id){ return loans.find(l=>l.id===id); }
+function paymentsFor(loanId){ return payments.filter(p=>p.loan===loanId); }
+function paidOf(l){ return paymentsFor(l.id).reduce((s,p)=>s+p.capitalPortion+p.interestPortion,0); }
+function principalPaid(l){ return paymentsFor(l.id).reduce((s,p)=>s+p.capitalPortion,0); }
+function interestPaidOf(l){ return paymentsFor(l.id).reduce((s,p)=>s+p.interestPortion,0); }
+function totalCapitalIn(){ return capitalEntries.reduce((s,c)=>s+c.amount,0); }
+function totalWithdrawn(){ return withdrawals.reduce((s,w)=>s+w.amount,0); }
+function capitalNow(){ return totalCapitalIn() - totalWithdrawn(); }
+
+function amortizedInstallment(principal, ratePct, n){
+  const r = ratePct/100;
+  if(r<=0) return principal/n;
+  return principal*r*Math.pow(1+r,n) / (Math.pow(1+r,n)-1);
+}
+function totalDue(l){
+  if(l.interestType==='Diminishing'){
+    const n = Math.max(1, l.terms||1);
+    return amortizedInstallment(l.principal, l.rate, n) * n;
+  }
+  const n = Math.max(1, l.terms||1);
+  return l.principal * (1 + (l.rate/100)*n);
+}
+function cycleInterestDue(balance, rate){ return balance * (rate/100); }
+function simulateFlexibleLoan(l){
+  const fd = freqDaysMap[l.frequency||'monthly'];
+  const S = daysSince(l.loanDate);
+
+  // Convert every recorded payment to days-after-loan-date.
+  // Backtracked payments carry their real date via daysAgo, so they land
+  // in the correct cycle automatically.
+  const pays = paymentsFor(l.id).map(p => ({
+    ...p,
+    sinceLoan: S - p.daysAgo   // days from loan start to when payment was made
+  })).filter(p => p.sinceLoan >= 0);
+
+  // Find which cycles actually have a recorded payment entry.
+  // We ONLY process cycles where you've explicitly recorded something —
+  // months you haven't entered yet are simply pending, not auto-compounded.
+  const recordedCycles = new Set(pays.map(p => Math.floor(p.sinceLoan / fd)));
+
+  // Walk cycles in order, but only settle ones that have a recorded entry.
+  // The highest recorded cycle index tells us how far the simulation runs.
+  const maxRecordedCycle = recordedCycles.size > 0 ? Math.max(...recordedCycles) : -1;
+
+  let balance = l.principal;
+  const capEvents = [];
+
+  for(let c = 0; c <= maxRecordedCycle; c++){
+    if(!recordedCycles.has(c)){
+      // No entry recorded for this cycle yet — skip it entirely.
+      // It is neither compounded nor counted as missed.
+      continue;
+    }
+
+    // Interest due this cycle is on the CURRENT balance (compounding applies
+    // because previous missed cycles already grew the balance).
+    const due = cycleInterestDue(balance, l.rate);
+
+    let paidInterest = 0, paidCapital = 0;
+    pays.forEach(p => {
+      if(Math.floor(p.sinceLoan / fd) === c){
+        paidInterest += p.interestPortion;
+        paidCapital  += p.capitalPortion;
+      }
+    });
+
+    const shortfall = Math.max(0, due - paidInterest);
+
+    // If interest was recorded as ₱0 (or short), THEN we compound —
+    // because you've confirmed this cycle happened and interest wasn't paid.
+    if(shortfall > 0.5){
+      balance += shortfall;
+      capEvents.push({ amount: shortfall, daysAgo: S - (c + 1) * fd });
+    }
+
+    balance = Math.max(0, balance - paidCapital);
+  }
+
+  // Current open cycle: show interest due based on current balance,
+  // but only if it has a recorded entry (otherwise nothing is owed yet in the UI).
+  const totalCycles = Math.max(0, Math.floor(S / fd));
+  const currentCycleDue = cycleInterestDue(balance, l.rate);
+  let paidInterestThisCycle = 0, paidCapitalThisCycle = 0;
+  if(recordedCycles.has(totalCycles)){
+    pays.forEach(p => {
+      if(Math.floor(p.sinceLoan / fd) === totalCycles){
+        paidInterestThisCycle += p.interestPortion;
+        paidCapitalThisCycle  += p.capitalPortion;
+      }
+    });
+  }
+  balance = Math.max(0, balance - paidCapitalThisCycle);
+  const currentCycleOutstanding = recordedCycles.has(totalCycles)
+    ? Math.max(0, currentCycleDue - paidInterestThisCycle)
+    : 0; // not yet entered — not yet owed in the system
+
+  return {
+    balance,
+    currentCycleDue,
+    currentCycleOutstanding,
+    totalUnpaidInterest: currentCycleOutstanding, // alias kept for compat
+    capEvents,
+    maxRecordedCycle,
+    totalCycles
+  };
+}
+function unpaidPrincipal(l){
+  if(l.interestType==='Flexible') return simulateFlexibleLoan(l).balance;
+  return Math.max(0, l.principal - principalPaid(l));
+}
+function outstanding(l){
+  if(l.interestType==='Flexible'){ const sim = simulateFlexibleLoan(l); return sim.balance + sim.currentCycleOutstanding; }
+  return Math.max(0, totalDue(l) - paidOf(l));
+}
+function dueInDays(l){
+  const fd = freqDaysMap[l.frequency||'monthly'];
+  const since = daysSince(l.loanDate);
+  if(l.interestType==='Flexible'){
+    return fd - (since % fd);
+  }
+  const n = Math.max(1, l.terms||1);
+  const passed = Math.min(n, Math.floor(since/fd));
+  const nextIdx = Math.min(n, passed+1);
+  return nextIdx*fd - since;
+}
+function autoSplit(l, amount){
+  if(l.interestType==='Flexible'){
+    const sim = simulateFlexibleLoan(l);
+    const due = sim.currentCycleOutstanding;
+    const interestPortion = Math.min(amount, due);
+    return { capitalPortion: amount-interestPortion, interestPortion };
+  } else if(l.interestType==='Diminishing'){
+    const interestDue = unpaidPrincipal(l) * (l.rate/100);
+    const interestPortion = Math.min(amount, interestDue);
+    return { capitalPortion: amount-interestPortion, interestPortion };
+  } else {
+    const capitalPortion = Math.min(amount, unpaidPrincipal(l));
+    return { capitalPortion, interestPortion: amount-capitalPortion };
+  }
+}
+function rebuildCapitalizations(){
+  capitalizations = [];
+  loans.forEach(l=>{
+    if(l.interestType!=='Flexible') return;
+    const sim = simulateFlexibleLoan(l);
+    sim.capEvents.forEach((ev, idx)=>{
+      capSeq++;
+      capitalizations.push({ id:'C'+capSeq, loan:l.id, amount:ev.amount, daysAgo: Math.max(0,ev.daysAgo), manual:false });
+    });
+  });
+  manualAdjustments.forEach(m=>{
+    capitalizations.push({ id:m.id, loan:m.loan, amount:m.amount, daysAgo:m.daysAgo, manual:true, note:m.note });
+  });
+  capitalizations.sort((a,b)=>a.daysAgo-b.daysAgo);
+}
+function recomputeStatuses(){
+  loans.forEach(l=>{
+    if(l.interestType==='Flexible'){
+      const bal = simulateFlexibleLoan(l).balance;
+      l.status = bal<=0.5 ? 'Paid' : (dueInDays(l)<0 ? 'Overdue' : 'Active');
+    } else {
+      if(outstanding(l) <= 0.5){ l.status='Paid'; }
+      else if(dueInDays(l) < 0){ l.status='Overdue'; }
+      else { l.status='Active'; }
+    }
+  });
+}
+
+document.getElementById('tabs').addEventListener('click', e=>{
+  const btn = e.target.closest('button[data-tab]');
+  if(!btn) return;
+  document.querySelectorAll('nav.tabs button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.getElementById('panel-'+btn.dataset.tab).classList.add('active');
+});
+function toast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 2400);
+}
+
+function renderScheduleModeUI(){
+  const btn = document.getElementById('toggle-schedule-mode');
+  const hint = document.getElementById('schedule-mode-hint');
+  // Compounding always happens — unpaid interest rolls into the balance every closed cycle.
+  // The mode toggle is kept for UI familiarity but both modes now compound.
+  btn.textContent = '🔄 Compounding interest active';
+  hint.textContent = "Unpaid interest compounds every cycle — it rolls into the principal balance automatically at the end of each period and earns interest going forward. Use the 🔥 button to backtrack payments or manually adjust.";
+}
+document.getElementById('toggle-schedule-mode').addEventListener('click', ()=>{
+  alert('Compounding interest is always active for Flexible loans.\n\nUnpaid interest at the end of each cycle automatically rolls into the principal balance — so the next cycle charges interest on the larger amount. This is true compound interest.\n\nUse the 🔥 button on any loan to backtrack payments or manually adjust the balance.');
+});
+
+let missedFormLoanId = null;
+let miMode = 'missed';
+function openMissedInterestForm(loanId){
+  const l = loanById(loanId); if(!l) return;
+  missedFormLoanId = loanId;
+  const sim = simulateFlexibleLoan(l);
+  const suggested = Math.round(sim.currentCycleOutstanding);
+  const pendingM = sim.totalCycles - (sim.maxRecordedCycle + 1);
+  const pendingStr = pendingM > 0 ? ` · <span style="color:var(--amber-dark);">⏳ ${pendingM} month${pendingM>1?'s':''} not yet entered</span>` : '';
+  document.getElementById('missed-form-loan-label').innerHTML =
+    `<strong>${l.id} · ${borrowerName(l.borrower)}</strong> — balance (principal + compounded): <strong>${fmt(sim.balance)}</strong> · this cycle interest: <strong>${fmt(sim.currentCycleDue)}</strong>${pendingStr}`;
+  document.getElementById('mi-amount').value = suggested>0 ? suggested : '';
+  document.getElementById('mi-date').value = todayISO();
+  document.getElementById('mi-note').value = '';
+  document.getElementById('mi-capital-paid').value = '';
+  document.getElementById('mi-interest-paid').value = suggested>0 ? suggested : '';
+  document.getElementById('mi-date-paid').value = todayISO();
+  document.getElementById('mi-note-paid').value = '';
+  setMiMode('missed');
+  document.getElementById('add-loan-form').classList.remove('show');
+  document.getElementById('add-missed-form').classList.add('show');
+  document.getElementById('add-missed-form').scrollIntoView({behavior:'smooth', block:'center'});
+}
+function setMiMode(mode){
+  miMode = mode;
+  document.getElementById('mi-mode-missed').classList.toggle('active', mode==='missed');
+  document.getElementById('mi-mode-paid').classList.toggle('active', mode==='paid');
+  document.getElementById('mi-missed-fields').style.display = mode==='missed' ? 'block' : 'none';
+  document.getElementById('mi-paid-fields').style.display = mode==='paid' ? 'block' : 'none';
+  document.getElementById('save-missed-label').textContent = mode==='missed' ? 'Add to principal' : 'Record backtracked payment';
+}
+document.getElementById('mi-mode-missed').addEventListener('click', ()=>setMiMode('missed'));
+document.getElementById('mi-mode-paid').addEventListener('click', ()=>setMiMode('paid'));
+document.getElementById('cancel-missed').addEventListener('click', ()=>{
+  document.getElementById('add-missed-form').classList.remove('show'); missedFormLoanId = null;
+});
+document.getElementById('save-missed').addEventListener('click', ()=>{
+  const l = loanById(missedFormLoanId); if(!l){ toast('Pick a loan first 🙂'); return; }
+
+  if(miMode==='missed'){
+    // Capitalize unpaid interest into principal
+    const amount = parseFloat(document.getElementById('mi-amount').value);
+    const note = document.getElementById('mi-note').value.trim();
+    if(!amount || amount<=0){ toast('Enter an interest amount first 🙂'); return; }
+    l.principal += amount;
+    l.loanDate = todayISO();
+    miSeq++;
+    manualAdjustments.push({ id:'MI'+miSeq, loan:l.id, amount, note: note||'—', daysAgo:0 });
+    toast('Added to principal 🔥');
+
+  } else {
+    // Backtrack a real payment (capital + interest, both optional)
+    const capitalPaid = parseFloat(document.getElementById('mi-capital-paid').value) || 0;
+    const interestPaid = parseFloat(document.getElementById('mi-interest-paid').value) || 0;
+    const note = document.getElementById('mi-note-paid').value.trim();
+    const dateVal = document.getElementById('mi-date-paid').value || todayISO();
+    if(capitalPaid < 0 || interestPaid < 0){ toast('Amounts can\'t be negative 🙂'); return; }
+    if(capitalPaid === 0 && interestPaid === 0){ toast('Enter at least one amount — capital or interest 🙂'); return; }
+    paySeq++;
+    payments.unshift({
+      id: 'P'+paySeq, loan: l.id,
+      capitalPortion: capitalPaid, interestPortion: interestPaid,
+      daysAgo: Math.max(0, daysSince(dateVal)),
+      note: note || '—'
+    });
+    const parts = [];
+    if(capitalPaid > 0) parts.push(`capital ${fmt(capitalPaid)}`);
+    if(interestPaid > 0) parts.push(`interest ${fmt(interestPaid)}`);
+    toast(`Backtracked payment recorded — ${parts.join(' + ')} ✅`);
+  }
+
+  document.getElementById('add-missed-form').classList.remove('show');
+  missedFormLoanId = null;
+  renderAll();
+});
+
+// Capital
+document.getElementById('toggle-add-capital').addEventListener('click', ()=>{
+  editingCapId = null;
+  document.getElementById('cap-amount').value=''; document.getElementById('cap-note').value='';
+  document.getElementById('save-capital-label').textContent='Add capital';
+  document.getElementById('withdraw-form').classList.remove('show');
+  document.getElementById('add-capital-form').classList.toggle('show');
+});
+document.getElementById('cancel-capital').addEventListener('click', ()=>{
+  document.getElementById('add-capital-form').classList.remove('show'); editingCapId=null;
+});
+let editingCapId = null;
+document.getElementById('save-capital').addEventListener('click', ()=>{
+  const amount = parseFloat(document.getElementById('cap-amount').value);
+  const note = document.getElementById('cap-note').value.trim();
+  if(!amount || amount<=0){ toast('Enter an amount first 🙂'); return; }
+  if(editingCapId){
+    const c = capitalEntries.find(x=>x.id===editingCapId);
+    c.amount = amount; c.note = note||'—';
+    toast('Capital entry updated ✏️');
+  } else {
+    capEntrySeq++;
+    capitalEntries.unshift({ id:'K'+capEntrySeq, amount, note: note||'—', daysAgo:0 });
+    toast('Capital added 💰');
+  }
+  editingCapId = null;
+  document.getElementById('add-capital-form').classList.remove('show');
+  renderAll();
+});
+function editCapitalEntry(id){
+  const c = capitalEntries.find(x=>x.id===id); if(!c) return;
+  editingCapId = id;
+  document.getElementById('cap-amount').value = c.amount;
+  document.getElementById('cap-note').value = c.note==='—' ? '' : c.note;
+  document.getElementById('save-capital-label').textContent='Update entry';
+  document.getElementById('add-capital-form').classList.add('show');
+}
+function deleteCapitalEntry(id){
+  if(!confirmAction('Delete this capital entry?')) return;
+  capitalEntries = capitalEntries.filter(x=>x.id!==id);
+  renderAll();
+  toast('Capital entry deleted');
+}
+
+document.getElementById('toggle-withdraw').addEventListener('click', ()=>{
+  editingWdId = null;
+  document.getElementById('wd-amount').value=''; document.getElementById('wd-note').value='';
+  document.getElementById('save-withdraw-label').textContent='Withdraw';
+  document.getElementById('add-capital-form').classList.remove('show');
+  document.getElementById('withdraw-form').classList.toggle('show');
+});
+document.getElementById('cancel-withdraw').addEventListener('click', ()=>{
+  document.getElementById('withdraw-form').classList.remove('show'); editingWdId=null;
+});
+let editingWdId = null;
+document.getElementById('save-withdraw').addEventListener('click', ()=>{
+  const amount = parseFloat(document.getElementById('wd-amount').value);
+  const note = document.getElementById('wd-note').value.trim();
+  if(!amount || amount<=0){ toast('Enter an amount first 🙂'); return; }
+  if(editingWdId){
+    const w = withdrawals.find(x=>x.id===editingWdId);
+    w.amount = amount; w.note = note||'—';
+    toast('Withdrawal updated ✏️');
+  } else {
+    const deployed = loans.filter(l=>l.status!=='Paid').reduce((s,l)=>s+unpaidPrincipal(l),0);
+    const available = capitalNow() - deployed;
+    if(amount > available){ if(!confirmAction(`This is more than your current cash available (${fmt(available)}). Withdraw anyway?`)) return; }
+    witSeq++;
+    withdrawals.unshift({ id:'W'+witSeq, amount, note: note||'—', daysAgo:0 });
+    toast('Withdrawal recorded 💸');
+  }
+  editingWdId = null;
+  document.getElementById('withdraw-form').classList.remove('show');
+  renderAll();
+});
+function editWithdrawal(id){
+  const w = withdrawals.find(x=>x.id===id); if(!w) return;
+  editingWdId = id;
+  document.getElementById('wd-amount').value = w.amount;
+  document.getElementById('wd-note').value = w.note==='—' ? '' : w.note;
+  document.getElementById('save-withdraw-label').textContent='Update entry';
+  document.getElementById('withdraw-form').classList.add('show');
+}
+function deleteWithdrawal(id){
+  if(!confirmAction('Delete this withdrawal record?')) return;
+  withdrawals = withdrawals.filter(x=>x.id!==id);
+  renderAll();
+  toast('Withdrawal deleted');
+}
+document.getElementById('toggle-capital-history').addEventListener('click', ()=>{
+  document.getElementById('capital-history-panel').classList.toggle('show');
+});
+document.getElementById('toggle-withdraw-history').addEventListener('click', ()=>{
+  document.getElementById('withdraw-history-panel').classList.toggle('show');
+});
+function renderCapitalHistory(){
+  const list = document.getElementById('capital-history-list');
+  list.innerHTML = capitalEntries.length ? capitalEntries.map(c=>`
+    <div class="item-row row-between">
+      <div><p style="margin:0; font-weight:600;">${fmt(c.amount)}</p>
+      <p class="small muted" style="margin:2px 0 0;">${c.note} · ${c.daysAgo===0?'today':c.daysAgo+' days ago'}</p></div>
+      <div style="display:flex; gap:6px;">
+        <button class="icon-btn" aria-label="Edit" onclick="editCapitalEntry('${c.id}')">✏️</button>
+        <button class="icon-btn danger" aria-label="Delete" onclick="deleteCapitalEntry('${c.id}')">🗑️</button>
+      </div>
+    </div>`).join('') : `<div class="empty">No capital added yet.</div>`;
+  const wlist = document.getElementById('withdraw-history-list');
+  wlist.innerHTML = withdrawals.length ? withdrawals.map(w=>`
+    <div class="item-row row-between">
+      <div><p style="margin:0; font-weight:600;">${fmt(w.amount)}</p>
+      <p class="small muted" style="margin:2px 0 0;">${w.note} · ${w.daysAgo===0?'today':w.daysAgo+' days ago'}</p></div>
+      <div style="display:flex; gap:6px;">
+        <button class="icon-btn" aria-label="Edit" onclick="editWithdrawal('${w.id}')">✏️</button>
+        <button class="icon-btn danger" aria-label="Delete" onclick="deleteWithdrawal('${w.id}')">🗑️</button>
+      </div>
+    </div>`).join('') : `<div class="empty">No withdrawals yet.</div>`;
+}
+
+function renderCapital(){
+  const capital = capitalNow();
+  const deployed = loans.filter(l=>l.status!=='Paid').reduce((s,l)=>s+unpaidPrincipal(l),0);
+  const profit = loans.reduce((s,l)=>s+interestPaidOf(l),0);
+  const available = capital - deployed;
+  document.getElementById('capital-cards').innerHTML = `
+    <div class="stat" style="background:var(--plum-bg); border-color:var(--plum-bg);">
+      <div class="lbl" style="color:var(--plum-dark);">🏦 Capital</div>
+      <div class="val" style="color:var(--plum-dark);">${fmt(capital)}</div>
+    </div>
+    <div class="stat"><div class="lbl">📤 Capital deployed</div><div class="val">${fmt(deployed)}</div></div>
+    <div class="stat" style="background:var(--sky-bg); border-color:var(--sky-bg);">
+      <div class="lbl" style="color:var(--sky-dark);">💵 Cash available</div><div class="val" style="color:var(--sky-dark);">${fmt(available)}</div>
+    </div>
+    <div class="stat" style="background:var(--amber-bg); border-color:var(--amber-bg);">
+      <div class="lbl" style="color:var(--amber-dark);">📈 Profit earned</div><div class="val" style="color:var(--amber-dark);">${fmt(profit)}</div>
+    </div>`;
+}
+function renderDashboard(){
+  renderCapital();
+  renderCapitalHistory();
+  const totalLent = loans.reduce((s,l)=>s+l.principal,0);
+  const totalPaid = loans.reduce((s,l)=>s+paidOf(l),0);
+  const outstandingTotal = loans.reduce((s,l)=>s+outstanding(l),0);
+  const overdueCount = loans.filter(l=>l.status==='Overdue').length;
+  document.getElementById('stat-cards').innerHTML = `
+    <div class="stat" style="background:var(--terra-bg); border-color:var(--terra-bg);"><div class="lbl" style="color:var(--terra-dark);">👛 Total outstanding</div><div class="val" style="color:var(--terra-dark);">${fmt(outstandingTotal)}</div></div>
+    <div class="stat"><div class="lbl">🐷 Total lent</div><div class="val">${fmt(totalLent)}</div></div>
+    <div class="stat" style="background:var(--blush-bg); border-color:var(--blush-bg);"><div class="lbl" style="color:var(--blush-dark);">⚠️ Overdue loans</div><div class="val" style="color:var(--blush-dark);">${overdueCount}</div></div>
+    <div class="stat" style="background:var(--sage-bg); border-color:var(--sage-bg);"><div class="lbl" style="color:var(--sage-dark);">✅ Collected</div><div class="val" style="color:var(--sage-dark);">${fmt(totalPaid)}</div></div>`;
+
+  const upcoming = loans.filter(l=>l.status==='Active' && dueInDays(l)>=0).sort((a,b)=>dueInDays(a)-dueInDays(b));
+  document.getElementById('upcoming-list').innerHTML = upcoming.length ? upcoming.map(l=>{
+    const due = outstanding(l);
+    let pct, note;
+    if(l.interestType==='Flexible'){
+      const sim = simulateFlexibleLoan(l);
+      pct = Math.min(100, Math.round(((sim.currentCycleDue-sim.currentCycleOutstanding)/Math.max(1,sim.currentCycleDue))*100));
+      note = `interest due this cycle`;
+    } else {
+      pct = Math.min(100, Math.round((paidOf(l)/Math.max(1,totalDue(l)))*100));
+      note = `${pct}% repaid`;
+    }
+    const din = dueInDays(l);
+    return `<div class="item-row">
+      <div class="row-between"><span style="font-weight:600;">${borrowerName(l.borrower)}</span><span style="font-weight:700; color:var(--terra-dark);">${fmt(due)}</span></div>
+      <div class="pbar"><div style="width:${pct}%; background:var(--terra);"></div></div>
+      <p class="small muted" style="margin:4px 0 0;">${note} · due in ${din} day${din===1?'':'s'}</p>
+    </div>`;
+  }).join('') : `<div class="empty">No upcoming dues — nice and tidy!</div>`;
+
+  const overdue = loans.filter(l=>l.status==='Overdue');
+  document.getElementById('overdue-list').innerHTML = overdue.length ? overdue.map(l=>`
+    <div class="item-row row-between">
+      <div><p style="margin:0; font-weight:600;">${borrowerName(l.borrower)}</p>
+      <p class="small" style="margin:2px 0 0; color:var(--blush-dark);">${l.id} · ${fmt(outstanding(l))} due · ${Math.abs(dueInDays(l))} days late</p></div>
+      <button class="cta ghost" onclick="quickPay('${l.id}')">📞 Follow up</button>
+    </div>`).join('') : `<div class="empty">Nothing overdue right now.</div>`;
+
+  renderWeekPlan();
+
+  const capCard = document.getElementById('cap-events-card');
+  if(capitalizations.length){
+    capCard.style.display='block';
+    document.getElementById('cap-events-list').innerHTML = capitalizations.slice(0,8).map(c=>{
+      const l = loanById(c.loan);
+      return `<div class="item-row row-between">
+        <div><p style="margin:0; font-weight:600;">${l?borrowerName(l.borrower):'—'}</p>
+        <p class="small muted" style="margin:2px 0 0;">${c.loan} · ${c.manual ? ('manually added' + (c.note?(' — '+c.note):'')) : 'missed interest rolled into the loan'}</p></div>
+        <span style="font-weight:700; color:var(--blush-dark);">+${fmt(c.amount)}</span>
+      </div>`;
+    }).join('');
+  } else { capCard.style.display='none'; }
+}
+function quickPay(loanId){
+  document.querySelector('button[data-tab="payments"]').click();
+  document.getElementById('pay-loan').value = loanId;
+  updateLoanContext();
+}
+function renderWeekPlan(){
+  const strip = document.getElementById('week-strip');
+  const detail = document.getElementById('week-detail');
+  let days = [];
+  for(let i=0;i<7;i++){
+    const d = addDays(i);
+    const due = loans.filter(l=>l.status!=='Paid' && dueInDays(l)===i);
+    days.push({ date:d, i, due });
+  }
+  strip.innerHTML = days.map(day=>`
+    <div class="day-pill ${day.i===0?'today':''}" data-day="${day.i}" style="cursor:pointer; ${day.due.length?'border:1px solid var(--terra);':''}">
+      <div class="d">${day.i===0?'Today':day.date.toLocaleDateString('en-PH',{weekday:'short'})}</div>
+      <div class="n">${day.date.getDate()}</div>
+      ${day.due.length?`<div style="font-size:10px; font-weight:700; color:var(--terra-dark); margin-top:2px;">${day.due.length} due</div>`:''}
+    </div>`).join('');
+  function showDay(i){
+    const day = days[i];
+    detail.innerHTML = day.due.length ? day.due.map(l=>`
+      <div class="item-row row-between">
+        <div><p style="margin:0; font-weight:600;">${borrowerName(l.borrower)}</p><p class="small muted" style="margin:2px 0 0;">${l.id}</p></div>
+        <span style="font-weight:700; color:var(--terra-dark);">${fmt(outstanding(l))}</span>
+      </div>`).join('') : `<p class="small muted" style="margin:0;">No collections scheduled for ${day.i===0?'today':fmtDate(day.date)}.</p>`;
+  }
+  strip.querySelectorAll('.day-pill').forEach(p=>p.addEventListener('click', ()=>showDay(+p.dataset.day)));
+  if(days.length) showDay(0);
+}
+
+// Borrowers CRUD
+let editingBorrowerId = null;
+document.getElementById('toggle-add-borrower').addEventListener('click', ()=>{
+  editingBorrowerId = null;
+  document.getElementById('nb-name').value=''; document.getElementById('nb-phone').value='';
+  document.getElementById('save-borrower-label').textContent = 'Save borrower';
+  document.getElementById('add-borrower-form').classList.toggle('show');
+});
+document.getElementById('cancel-borrower').addEventListener('click', ()=>{
+  document.getElementById('add-borrower-form').classList.remove('show'); editingBorrowerId = null;
+});
+document.getElementById('save-borrower').addEventListener('click', ()=>{
+  const name = document.getElementById('nb-name').value.trim();
+  const phone = document.getElementById('nb-phone').value.trim();
+  if(!name){ toast('Give your borrower a name first 🙂'); return; }
+  if(editingBorrowerId){
+    const b = borrowers.find(x=>x.id===editingBorrowerId);
+    b.name = name; b.phone = phone || '—';
+    toast('Borrower updated ✏️');
+  } else {
+    borrowerSeq++;
+    borrowers.push({ id:'B'+borrowerSeq, name, phone: phone || '—' });
+    toast(name + ' added to your borrowers 🌸');
+  }
+  editingBorrowerId = null;
+  document.getElementById('add-borrower-form').classList.remove('show');
+  renderAll();
+});
+function editBorrower(id){
+  const b = borrowers.find(x=>x.id===id); if(!b) return;
+  editingBorrowerId = id;
+  document.getElementById('nb-name').value = b.name;
+  document.getElementById('nb-phone').value = b.phone==='—' ? '' : b.phone;
+  document.getElementById('save-borrower-label').textContent = 'Update borrower';
+  document.getElementById('add-borrower-form').classList.add('show');
+  document.getElementById('panel-borrowers').scrollIntoView({behavior:'smooth', block:'start'});
+}
+function deleteBorrower(id){
+  const b = borrowers.find(x=>x.id===id); if(!b) return;
+  const theirLoans = loans.filter(l=>l.borrower===id);
+  const msg = theirLoans.length ? `Delete ${b.name}? This will also remove their ${theirLoans.length} loan(s) and related payment history.` : `Delete ${b.name}?`;
+  if(!confirmAction(msg)) return;
+  const loanIds = theirLoans.map(l=>l.id);
+  loans = loans.filter(l=>l.borrower!==id);
+  payments = payments.filter(p=>!loanIds.includes(p.loan));
+  capitalizations = capitalizations.filter(c=>!loanIds.includes(c.loan));
+  manualAdjustments = manualAdjustments.filter(m=>!loanIds.includes(m.loan));
+  borrowers = borrowers.filter(x=>x.id!==id);
+  renderAll();
+  toast(b.name + ' removed');
+}
+function renderBorrowers(filter=''){
+  const list = document.getElementById('borrower-list');
+  const f = filter.trim().toLowerCase();
+  const filtered = borrowers.filter(b=>b.name.toLowerCase().includes(f));
+  list.innerHTML = filtered.length ? filtered.map((b,idx)=>{
+    const bl = loans.filter(l=>l.borrower===b.id);
+    const principal = bl.reduce((s,l)=>s+l.principal,0);
+    const outstandingSum = bl.reduce((s,l)=>s+outstanding(l),0);
+    const hasOverdue = bl.some(l=>l.status==='Overdue');
+    const c = colorWheel[idx % colorWheel.length];
+    return `<div class="card" style="padding:16px 18px;">
+      <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
+        <div class="avatar" style="background:${c.bg}; color:${c.fg};">${initials(b.name)}</div>
+        <div style="flex:1;"><p style="margin:0; font-weight:600;">${b.name}</p><p class="small muted" style="margin:2px 0 0;">${b.phone}</p></div>
+        ${hasOverdue?'<span class="badge badge-overdue">Overdue</span>':''}
+        <button class="icon-btn" aria-label="Edit borrower" onclick="editBorrower('${b.id}')">✏️</button>
+        <button class="icon-btn danger" aria-label="Delete borrower" onclick="deleteBorrower('${b.id}')">🗑️</button>
+      </div>
+      <div class="row-between small"><span class="muted">Total borrowed</span><span style="font-weight:600;">${fmt(principal)}</span></div>
+      <div class="row-between small" style="margin-top:6px;"><span class="muted">Outstanding</span><span style="font-weight:600; color:var(--terra-dark);">${fmt(outstandingSum)}</span></div>
+      <div class="row-between small" style="margin-top:6px;"><span class="muted">Active loans</span><span style="font-weight:600;">${bl.filter(l=>l.status!=='Paid').length}</span></div>
+    </div>`;
+  }).join('') : `<div class="empty" style="grid-column:1/-1;">${borrowers.length?('No borrowers match "'+filter+'"'):'No borrowers yet — add your first one above.'}</div>`;
+}
+document.getElementById('borrower-search').addEventListener('input', e=>renderBorrowers(e.target.value));
+
+// Loans CRUD
+let loanFilter = 'All';
+let editingLoanId = null;
+function populateBorrowerSelect(){
+  document.getElementById('nl-borrower').innerHTML = borrowers.map(b=>`<option value="${b.id}">${b.name}</option>`).join('');
+}
+function updateLoanFormHints(){
+  const type = document.getElementById('nl-interest-type').value;
+  document.getElementById('nl-terms-wrap').style.display = type==='Flexible' ? 'none' : 'flex';
+  const rateLabel = document.getElementById('nl-rate-label');
+  const hint = document.getElementById('nl-hint');
+  if(type==='Flat'){
+    rateLabel.textContent = 'Interest rate per term (%)';
+    hint.textContent = 'Interest accrues per term across the chosen installments and frequency.';
+  } else if(type==='Diminishing'){
+    rateLabel.textContent = 'Interest rate per installment (%)';
+    hint.textContent = 'Interest is recalculated each installment based on the remaining balance.';
+  } else {
+    rateLabel.textContent = 'Interest rate per cycle (%)';
+    hint.textContent = 'Capital can be paid anytime. Interest is charged every cycle on the current balance.';
+  }
+}
+document.getElementById('nl-interest-type').addEventListener('change', updateLoanFormHints);
+document.getElementById('toggle-add-loan').addEventListener('click', ()=>{
+  if(borrowers.length===0){ toast('Add a borrower first 🙂'); document.querySelector('button[data-tab="borrowers"]').click(); return; }
+  editingLoanId = null;
+  populateBorrowerSelect();
+  document.getElementById('nl-principal').value='';
+  document.getElementById('nl-loandate').value = todayISO();
+  document.getElementById('nl-interest-type').value='Flat';
+  document.getElementById('nl-rate').value='';
+  document.getElementById('nl-terms').value='1';
+  document.getElementById('nl-frequency').value='monthly';
+  document.getElementById('save-loan-label').textContent='Save loan';
+  updateLoanFormHints();
+  document.getElementById('add-loan-form').classList.toggle('show');
+});
+document.getElementById('cancel-loan').addEventListener('click', ()=>{
+  document.getElementById('add-loan-form').classList.remove('show'); editingLoanId = null;
+});
+document.getElementById('save-loan').addEventListener('click', ()=>{
+  const borrower = document.getElementById('nl-borrower').value;
+  const principal = parseFloat(document.getElementById('nl-principal').value);
+  const loanDate = document.getElementById('nl-loandate').value || todayISO();
+  const interestType = document.getElementById('nl-interest-type').value;
+  const rate = parseFloat(document.getElementById('nl-rate').value);
+  const terms = Math.max(1, parseInt(document.getElementById('nl-terms').value)||1);
+  const frequency = document.getElementById('nl-frequency').value;
+  if(!borrower || !principal || principal<=0 || isNaN(rate)){
+    toast('Fill in all loan fields first 🙂'); return;
+  }
+  if(editingLoanId){
+    const l = loanById(editingLoanId);
+    Object.assign(l, { borrower, principal, interestType, rate, terms, frequency, loanDate });
+    toast('Loan updated ✏️');
+  } else {
+    loanSeq++;
+    const id = 'LN' + String(loanSeq).padStart(3,'0');
+    loans.push({ id, borrower, principal, rate, interestType, terms, frequency, loanDate, status:'Active' });
+    toast('New loan ' + id + ' created ✨');
+  }
+  editingLoanId = null;
+  document.getElementById('add-loan-form').classList.remove('show');
+  renderAll();
+});
+function editLoan(id){
+  const l = loanById(id); if(!l) return;
+  editingLoanId = id;
+  populateBorrowerSelect();
+  document.getElementById('nl-borrower').value = l.borrower;
+  document.getElementById('nl-principal').value = l.principal;
+  document.getElementById('nl-loandate').value = l.loanDate;
+  document.getElementById('nl-interest-type').value = l.interestType;
+  document.getElementById('nl-rate').value = l.rate;
+  document.getElementById('nl-terms').value = l.terms;
+  document.getElementById('nl-frequency').value = l.frequency||'monthly';
+  document.getElementById('save-loan-label').textContent = 'Update loan';
+  updateLoanFormHints();
+  document.getElementById('add-loan-form').classList.add('show');
+}
+function deleteLoan(id){
+  const l = loanById(id); if(!l) return;
+  if(!confirmAction(`Delete loan ${id} for ${borrowerName(l.borrower)}? This also removes its payment history.`)) return;
+  loans = loans.filter(x=>x.id!==id);
+  payments = payments.filter(p=>p.loan!==id);
+  capitalizations = capitalizations.filter(c=>c.loan!==id);
+  manualAdjustments = manualAdjustments.filter(m=>m.loan!==id);
+  renderAll();
+  toast('Loan ' + id + ' deleted');
+}
+function renderLoanFilters(){
+  const wrap = document.getElementById('loan-filters');
+  const opts = ['All','Active','Overdue','Paid'];
+  wrap.innerHTML = opts.map(o=>`<button class="filter-chip ${o===loanFilter?'active':''}" data-f="${o}">${o}</button>`).join('');
+  wrap.querySelectorAll('button').forEach(btn=>btn.addEventListener('click', ()=>{ loanFilter = btn.dataset.f; renderLoanFilters(); renderLoans(); }));
+}
+function renderLoans(){
+  const rows = document.getElementById('loan-rows');
+  const filtered = loanFilter==='All' ? loans : loans.filter(l=>l.status===loanFilter);
+  const badgeClass = { Active:'badge-active', Overdue:'badge-overdue', Paid:'badge-paid' };
+  const methodClass = { Flat:'badge-flat', Diminishing:'badge-dim', Flexible:'badge-flex' };
+  rows.innerHTML = filtered.length ? filtered.map(l=>{
+    const din = dueInDays(l);
+    const nextDate = fmtDate(addDays(din));
+    const dueLabel = din>=0 ? `${nextDate} (in ${din}d)` : `${nextDate} (${Math.abs(din)}d late)`;
+    let pendingBadge = '';
+    if(l.interestType==='Flexible'){
+      const sim = simulateFlexibleLoan(l);
+      const pm = sim.totalCycles - (sim.maxRecordedCycle + 1);
+      if(pm > 0) pendingBadge = ` <span class="badge badge-flat" style="font-size:10px;">⏳ ${pm}mo pending</span>`;
+    }
+    return `<tr>
+      <td style="font-weight:600;">${l.id}</td>
+      <td>${borrowerName(l.borrower)}</td>
+      <td><span class="badge ${methodClass[l.interestType]}">${l.interestType}</span></td>
+      <td>${fmt(l.principal)}</td>
+      <td style="font-weight:600;">${fmt(outstanding(l))}</td>
+      <td class="small">${dueLabel}</td>
+      <td><span class="badge ${badgeClass[l.status]}">${l.status}</span>${pendingBadge}</td>
+      <td><div class="actions-cell">
+        ${l.interestType==='Flexible' ? `<button class="icon-btn" aria-label="Backtrack payment or capitalize missed interest" onclick="openMissedInterestForm('${l.id}')">🔥</button>` : ''}
+        <button class="icon-btn" aria-label="Edit loan" onclick="editLoan('${l.id}')">✏️</button>
+        <button class="icon-btn danger" aria-label="Delete loan" onclick="deleteLoan('${l.id}')">🗑️</button>
+      </div></td>
+    </tr>`;
+  }).join('') : `<tr><td colspan="8" class="empty">${loans.length?'No loans in this view':'No loans yet — add your first one above.'}</td></tr>`;
+}
+
+// ──────────────────────────────────────────────────────────────
+//  PAYMENTS — with per-field paid / not-paid toggles
+// ──────────────────────────────────────────────────────────────
+let splitMode = 'auto';
+// Track per-field state: 'paid' = input enabled; 'notpaid' = locked to 0
+let capitalFieldMode = 'paid';
+let interestFieldMode = 'paid';
+
+// Called by inline onclick on toggle buttons (needs global scope)
+function setFieldMode(field, mode){
+  if(field==='capital'){
+    capitalFieldMode = mode;
+    const input = document.getElementById('pay-capital');
+    const badge = document.getElementById('cap-zero-badge');
+    const paidBtn = document.getElementById('cap-paid-btn');
+    const notBtn = document.getElementById('cap-notpaid-btn');
+    paidBtn.className = mode==='paid' ? 'paid-on' : '';
+    notBtn.className = mode==='notpaid' ? 'notpaid-on' : '';
+    if(mode==='notpaid'){
+      input.value = ''; input.disabled = true; badge.style.display='inline-flex';
+      document.getElementById('cap-field-note').textContent = 'No capital was paid this period — recorded as ₱0.';
+    } else {
+      input.disabled = false; badge.style.display='none';
+      document.getElementById('cap-field-note').textContent = 'Enter how much was paid toward the loan principal.';
+    }
+  } else {
+    interestFieldMode = mode;
+    const input = document.getElementById('pay-interest');
+    const badge = document.getElementById('int-zero-badge');
+    const paidBtn = document.getElementById('int-paid-btn');
+    const notBtn = document.getElementById('int-notpaid-btn');
+    paidBtn.className = mode==='paid' ? 'paid-on' : '';
+    notBtn.className = mode==='notpaid' ? 'notpaid-on' : '';
+    if(mode==='notpaid'){
+      input.value = ''; input.disabled = true; badge.style.display='inline-flex';
+      document.getElementById('int-field-note').textContent = 'No interest was paid this period — recorded as ₱0.';
+    } else {
+      input.disabled = false; badge.style.display='none';
+      document.getElementById('int-field-note').textContent = 'Enter how much was paid as interest this period.';
+    }
+  }
+  updatePayPreview();
+}
+
+function updatePayPreview(){
+  const preview = document.getElementById('pay-preview');
+  if(splitMode !== 'manual'){ preview.classList.remove('show'); return; }
+  const capVal = capitalFieldMode==='notpaid' ? 0 : (parseFloat(document.getElementById('pay-capital').value)||0);
+  const intVal = interestFieldMode==='notpaid' ? 0 : (parseFloat(document.getElementById('pay-interest').value)||0);
+  const total = capVal + intVal;
+  const capTag = capitalFieldMode==='notpaid' ? '<span style="color:var(--blush-dark);">not paid</span>' : `<strong>${fmt(capVal)}</strong>`;
+  const intTag = interestFieldMode==='notpaid' ? '<span style="color:var(--blush-dark);">not paid</span>' : `<strong>${fmt(intVal)}</strong>`;
+  preview.innerHTML = `Will record: capital ${capTag} · interest ${intTag} · total collected <strong>${fmt(total)}</strong>`;
+  preview.classList.add('show');
+}
+
+// Wire up live preview on input
+['pay-capital','pay-interest'].forEach(id=>{
+  document.getElementById(id).addEventListener('input', updatePayPreview);
+});
+
+document.getElementById('split-auto').addEventListener('click', ()=>setSplitMode('auto'));
+document.getElementById('split-manual').addEventListener('click', ()=>setSplitMode('manual'));
+function setSplitMode(mode){
+  splitMode = mode;
+  document.getElementById('split-auto').classList.toggle('active', mode==='auto');
+  document.getElementById('split-manual').classList.toggle('active', mode==='manual');
+  document.getElementById('auto-amount-wrap').style.display = mode==='auto' ? 'block' : 'none';
+  document.getElementById('manual-amount-wrap').style.display = mode==='manual' ? 'flex' : 'none';
+  if(mode==='manual'){
+    // Reset toggles to 'paid' state when switching to manual
+    setFieldMode('capital','paid');
+    setFieldMode('interest','paid');
+  }
+  updatePayPreview();
+}
+
+function renderPaymentForm(){
+  const sel = document.getElementById('pay-loan');
+  const prev = sel.value;
+  sel.innerHTML = loans.filter(l=>l.status!=='Paid').map(l=>`<option value="${l.id}">${l.id} · ${borrowerName(l.borrower)} · ${fmt(outstanding(l))} owed</option>`).join('');
+  if(prev && loans.some(l=>l.id===prev && l.status!=='Paid')) sel.value = prev;
+  const dateInput = document.getElementById('pay-date');
+  if(!dateInput.value) dateInput.value = todayISO();
+  updateLoanContext();
+}
+document.getElementById('pay-loan').addEventListener('change', updateLoanContext);
+function updateLoanContext(){
+  const l = loanById(document.getElementById('pay-loan').value);
+  const box = document.getElementById('loan-context');
+  if(!l){ box.innerHTML = loans.length ? '' : 'No active loans yet.'; return; }
+  const din = dueInDays(l);
+  if(l.interestType==='Flexible'){
+    const sim = simulateFlexibleLoan(l);
+    const pendingMonths = sim.totalCycles - (sim.maxRecordedCycle + 1);
+    const pendingNote = pendingMonths > 0
+      ? ` · <span style="color:var(--amber-dark);">⏳ ${pendingMonths} month${pendingMonths>1?'s':''} not yet entered</span>`
+      : '';
+    box.innerHTML = `Balance (incl. compounded interest): <strong>${fmt(sim.balance)}</strong> · This cycle interest due: <strong>${fmt(sim.currentCycleDue)}</strong>${pendingNote}`;
+  } else {
+    box.innerHTML = `${l.interestType} loan · Total owed right now: <strong>${fmt(outstanding(l))}</strong> · Next due ${fmtDate(addDays(din))}`;
+  }
+}
+document.getElementById('pay-submit').addEventListener('click', ()=>{
+  const loanId = document.getElementById('pay-loan').value;
+  const l = loanById(loanId);
+  if(!l){ toast('Pick a loan first 🙂'); return; }
+  const dateVal = document.getElementById('pay-date').value || todayISO();
+  const daysAgo = Math.max(0, daysSince(dateVal));
+  let capitalPortion, interestPortion;
+
+  if(splitMode==='manual'){
+    // Respect the per-field toggles — "not paid" means 0
+    capitalPortion = capitalFieldMode==='notpaid' ? 0 : (parseFloat(document.getElementById('pay-capital').value)||0);
+    interestPortion = interestFieldMode==='notpaid' ? 0 : (parseFloat(document.getElementById('pay-interest').value)||0);
+    if(capitalPortion<0 || interestPortion<0){ toast('Amounts can\'t be negative 🙂'); return; }
+    // Only block if BOTH fields are in paid-mode but both empty (user forgot to enter)
+    if(capitalFieldMode==='paid' && interestFieldMode==='paid' && capitalPortion===0 && interestPortion===0){
+      // Allow it if the loan is Flexible (explicit ₱0 is valid), otherwise confirm
+      if(l.interestType!=='Flexible'){
+        if(!confirmAction('Both amounts are ₱0. Record this as a missed payment anyway?')) return;
+      }
+    }
+  } else {
+    const amtStr = document.getElementById('pay-amount').value;
+    const amt = amtStr==='' ? NaN : parseFloat(amtStr);
+    if(isNaN(amt) || amt < 0){ toast('Enter a valid amount (0 or more) 🙂'); return; }
+    const split = autoSplit(l, amt);
+    capitalPortion = split.capitalPortion; interestPortion = split.interestPortion;
+  }
+
+  // Explicit ₱0 interest on a Flexible loan → capitalize owed interest
+  let capitalizedNow = 0;
+  if(l.interestType==='Flexible' && interestPortion<=0){
+    const sim = simulateFlexibleLoan(l);
+    const owedInterest = sim.currentCycleOutstanding;
+    if(owedInterest > 0.5){
+      l.principal += owedInterest;
+      l.loanDate = todayISO();
+      miSeq++;
+      manualAdjustments.push({ id:'MI'+miSeq, loan:l.id, amount:owedInterest, note:'No interest paid — capitalized automatically', daysAgo:0 });
+      capitalizedNow = owedInterest;
+    }
+  }
+
+  paySeq++;
+  payments.unshift({ id:'P'+paySeq, loan:loanId, capitalPortion, interestPortion, daysAgo });
+
+  // Reset form fields
+  document.getElementById('pay-amount').value='';
+  document.getElementById('pay-capital').value='';
+  document.getElementById('pay-interest').value='';
+  document.getElementById('pay-date').value = todayISO();
+  // Reset toggles back to 'paid'
+  setFieldMode('capital','paid');
+  setFieldMode('interest','paid');
+  document.getElementById('pay-preview').classList.remove('show');
+
+  renderAll();
+  if(capitalizedNow>0.5){ toast(`No interest paid — ${fmt(capitalizedNow)} capitalized into the loan 🔥`); }
+  else if(capitalPortion===0 && interestPortion===0){ toast('Missed payment recorded — ₱0 collected 📝'); }
+  else { toast('Payment recorded — nice work! 🌸'); }
+});
+
+let editingPaymentId = null;
+function editPayment(id){ editingPaymentId = id; renderPaymentHistory(); }
+function savePaymentEdit(id){
+  const p = payments.find(x=>x.id===id);
+  const cap = parseFloat(document.getElementById('edit-cap-'+id).value)||0;
+  const int = parseFloat(document.getElementById('edit-int-'+id).value)||0;
+  p.capitalPortion = cap; p.interestPortion = int;
+  editingPaymentId = null;
+  renderAll();
+  toast('Payment updated ✏️');
+}
+function deletePayment(id){
+  if(!confirmAction('Delete this payment record?')) return;
+  payments = payments.filter(p=>p.id!==id);
+  renderAll();
+  toast('Payment deleted');
+}
+function renderPaymentHistory(){
+  const wrap = document.getElementById('payment-history');
+  const feed = [
+    ...payments.map(p=>({...p, kind:'payment'})),
+    ...capitalizations.map(c=>({...c, kind:'capitalization'}))
+  ].sort((a,b)=>a.daysAgo-b.daysAgo);
+  wrap.innerHTML = feed.length ? feed.map(item=>{
+    const l = loanById(item.loan);
+    if(item.kind==='capitalization'){
+      return `<div class="item-row row-between">
+        <div><p style="margin:0; font-weight:600;">${l?borrowerName(l.borrower):'—'} <span class="badge badge-capz" style="margin-left:6px;">interest capitalized</span></p>
+        <p class="small muted" style="margin:2px 0 0;">${item.loan} · ${fmtDate(addDays(-item.daysAgo))} · missed cycle rolled into the loan</p></div>
+        <span style="font-weight:700; color:var(--blush-dark);">+${fmt(item.amount)}</span>
+      </div>`;
+    }
+    const p = item;
+    const total = p.capitalPortion+p.interestPortion;
+    const isMissed = total === 0;
+    if(editingPaymentId===p.id){
+      return `<div class="item-row">
+        <p style="margin:0 0 8px; font-weight:600;">${l?borrowerName(l.borrower):'—'} · ${p.loan}</p>
+        <div class="form-grid" style="margin-bottom:8px;">
+          <div><label class="f-lbl">Capital (₱)</label><input type="number" id="edit-cap-${p.id}" value="${p.capitalPortion}"></div>
+          <div><label class="f-lbl">Interest (₱)</label><input type="number" id="edit-int-${p.id}" value="${p.interestPortion}"></div>
+        </div>
+        <div class="form-actions">
+          <button class="cta sage" onclick="savePaymentEdit('${p.id}')">Save</button>
+          <button class="cta ghost" onclick="editingPaymentId=null; renderPaymentHistory();">Cancel</button>
+        </div>
+      </div>`;
+    }
+    const capLabel = p.capitalPortion===0 ? '<span style="color:var(--ink-light);">capital ₱0</span>' : `capital ${fmt(p.capitalPortion)}`;
+    const intLabel = p.interestPortion===0 ? '<span style="color:var(--ink-light);">interest ₱0</span>' : `interest ${fmt(p.interestPortion)}`;
+    return `<div class="item-row row-between">
+      <div>
+        <div style="display:flex; align-items:center; gap:6px;">
+          <p style="margin:0; font-weight:600;">${l?borrowerName(l.borrower):'—'}</p>
+          ${isMissed ? '<span class="badge badge-overdue" style="font-size:10.5px;">missed</span>' : ''}
+        </div>
+        <p class="small muted" style="margin:2px 0 0;">${p.loan} · ${fmtDate(addDays(-p.daysAgo))}${p.daysAgo===0?' (today)':''} · ${capLabel} / ${intLabel}</p>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <span style="font-weight:700; color:${isMissed?'var(--ink-light)':'var(--sage-dark)'};">${isMissed?'—':'+'+fmt(total)}</span>
+        <button class="icon-btn" aria-label="Edit payment" onclick="editPayment('${p.id}')">✏️</button>
+        <button class="icon-btn danger" aria-label="Delete payment" onclick="deletePayment('${p.id}')">🗑️</button>
+      </div>
+    </div>`;
+  }).join('') : `<div class="empty">No payments logged yet</div>`;
+}
+
+// Cash flow
+function monthKey(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'); }
+function monthLabel(d){ return d.toLocaleDateString('en-PH',{month:'long', year:'numeric'}); }
+function computeCashFlow(){
+  const map = {};
+  function ensure(d){
+    const k = monthKey(d);
+    if(!map[k]) map[k] = { key:k, label: monthLabel(d), cashIn:0, cashOut:0 };
+    return map[k];
+  }
+  payments.forEach(p=>{ ensure(addDays(-p.daysAgo)).cashIn += p.capitalPortion+p.interestPortion; });
+  capitalEntries.forEach(c=>{ ensure(addDays(-c.daysAgo)).cashIn += c.amount; });
+  withdrawals.forEach(w=>{ ensure(addDays(-w.daysAgo)).cashOut += w.amount; });
+  loans.forEach(l=>{ ensure(new Date(l.loanDate+'T00:00:00')).cashOut += l.principal; });
+  return Object.values(map).sort((a,b)=>b.key.localeCompare(a.key));
+}
+function renderCashFlow(){
+  const rows = computeCashFlow();
+  const totalIn = rows.reduce((s,r)=>s+r.cashIn,0);
+  const totalOut = rows.reduce((s,r)=>s+r.cashOut,0);
+  document.getElementById('cashflow-summary').innerHTML = `
+    <div class="stat" style="background:var(--sage-bg); border-color:var(--sage-bg);"><div class="lbl" style="color:var(--sage-dark);">⬇️ Total cash in</div><div class="val" style="color:var(--sage-dark);">${fmt(totalIn)}</div></div>
+    <div class="stat" style="background:var(--blush-bg); border-color:var(--blush-bg);"><div class="lbl" style="color:var(--blush-dark);">⬆️ Total cash out</div><div class="val" style="color:var(--blush-dark);">${fmt(totalOut)}</div></div>
+    <div class="stat" style="background:var(--plum-bg); border-color:var(--plum-bg);"><div class="lbl" style="color:var(--plum-dark);">⚖️ Net</div><div class="val" style="color:var(--plum-dark);">${fmt(totalIn-totalOut)}</div></div>`;
+  const maxVal = Math.max(1, ...rows.map(r=>Math.max(r.cashIn,r.cashOut)));
+  const tableWrap = document.getElementById('cashflow-table');
+  tableWrap.innerHTML = rows.length ? rows.map(r=>`
+    <div class="item-row">
+      <div class="row-between" style="margin-bottom:8px;"><span style="font-weight:600;">${r.label}</span><span style="font-weight:700; color:${r.cashIn-r.cashOut>=0?'var(--sage-dark)':'var(--blush-dark)'};">${fmt(r.cashIn-r.cashOut)} net</span></div>
+      <div style="display:flex; align-items:center; gap:8px; margin-bottom:5px;">
+        <span class="small muted" style="width:60px;">Cash in</span>
+        <div class="hbar-track"><div class="hbar-fill" style="width:${(r.cashIn/maxVal)*100}%; background:var(--sage);"></div></div>
+        <span class="small" style="width:90px; text-align:right; font-weight:600;">${fmt(r.cashIn)}</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px;">
+        <span class="small muted" style="width:60px;">Cash out</span>
+        <div class="hbar-track"><div class="hbar-fill" style="width:${(r.cashOut/maxVal)*100}%; background:var(--blush);"></div></div>
+        <span class="small" style="width:90px; text-align:right; font-weight:600;">${fmt(r.cashOut)}</span>
+      </div>
+    </div>`).join('') : `<div class="empty">No activity yet.</div>`;
+}
+
+// Summary
+let summaryFilter = 'All';
+function computeSummaryRows(){
+  return loans.map(l=>{
+    const b = borrowers.find(x=>x.id===l.borrower);
+    return { borrowerName: b ? b.name : '—', phone: b ? b.phone : '—', loanId: l.id, method: l.interestType, principal: l.principal, outstanding: outstanding(l), status: l.status };
+  }).sort((a,b)=>a.borrowerName.localeCompare(b.borrowerName));
+}
+function renderSummaryFilters(){
+  const wrap = document.getElementById('summary-filters');
+  const opts = ['All','Outstanding','Settled'];
+  wrap.innerHTML = opts.map(o=>`<button class="filter-chip ${o===summaryFilter?'active':''}" data-f="${o}">${o}</button>`).join('');
+  wrap.querySelectorAll('button').forEach(btn=>btn.addEventListener('click', ()=>{ summaryFilter = btn.dataset.f; renderSummaryFilters(); renderSummary(); }));
+}
+function renderSummary(){
+  const rows = computeSummaryRows();
+  const borrowerIds = [...new Set(loans.map(l=>l.borrower))];
+  const settledBorrowers = borrowerIds.filter(bid=>loans.filter(l=>l.borrower===bid).every(l=>l.status==='Paid'));
+  const totalOutstandingAll = loans.reduce((s,l)=>s+outstanding(l),0);
+  document.getElementById('summary-stats').innerHTML = `
+    <div class="stat" style="background:var(--terra-bg); border-color:var(--terra-bg);"><div class="lbl" style="color:var(--terra-dark);">👥 Total borrowers</div><div class="val" style="color:var(--terra-dark);">${borrowers.length}</div></div>
+    <div class="stat" style="background:var(--sage-bg); border-color:var(--sage-bg);"><div class="lbl" style="color:var(--sage-dark);">✅ Fully settled</div><div class="val" style="color:var(--sage-dark);">${settledBorrowers.length}</div></div>
+    <div class="stat" style="background:var(--blush-bg); border-color:var(--blush-bg);"><div class="lbl" style="color:var(--blush-dark);">👛 With balance</div><div class="val" style="color:var(--blush-dark);">${borrowerIds.length-settledBorrowers.length}</div></div>
+    <div class="stat" style="background:var(--amber-bg); border-color:var(--amber-bg);"><div class="lbl" style="color:var(--amber-dark);">💰 Total outstanding</div><div class="val" style="color:var(--amber-dark);">${fmt(totalOutstandingAll)}</div></div>`;
+  let filtered = rows;
+  if(summaryFilter==='Outstanding') filtered = rows.filter(r=>r.status!=='Paid');
+  if(summaryFilter==='Settled') filtered = rows.filter(r=>r.status==='Paid');
+  const badgeClass = { Active:'badge-active', Overdue:'badge-overdue', Paid:'badge-paid' };
+  document.getElementById('summary-rows').innerHTML = filtered.length ? filtered.map(r=>`
+    <tr>
+      <td style="font-weight:600;">${r.borrowerName}</td>
+      <td class="small muted">${r.phone}</td>
+      <td>${r.loanId}</td>
+      <td><span class="badge ${r.method==='Diminishing'?'badge-dim':r.method==='Flexible'?'badge-flex':'badge-flat'}">${r.method}</span></td>
+      <td>${fmt(r.principal)}</td>
+      <td style="font-weight:600;">${fmt(r.outstanding)}</td>
+      <td><span class="badge ${badgeClass[r.status]}">${r.status}</span></td>
+    </tr>`).join('') : `<tr><td colspan="7" class="empty">${loans.length?'No loans in this view':'No loans yet'}</td></tr>`;
+}
+document.getElementById('summary-export-csv').addEventListener('click', ()=>{
+  const rows = computeSummaryRows();
+  const out = [['Borrower','Phone','Loan ID','Method','Principal','Outstanding','Status']];
+  rows.forEach(r=>out.push([r.borrowerName, r.phone, r.loanId, r.method, r.principal, r.outstanding, r.status]));
+  downloadFile('td-microfinance-summary.csv', out.map(r=>r.map(csvCell).join(',')).join('\n'), 'text/csv');
+  toast('Summary exported 📄');
+});
+document.getElementById('summary-export-pdf').addEventListener('click', ()=>{
+  const rows = computeSummaryRows();
+  let html = `<h1>TD Microfinance Business — Borrower Summary</h1><p class="meta">Generated ${todayBase.toLocaleDateString('en-PH',{ month:'long', day:'numeric', year:'numeric' })}</p>`;
+  html += `<table><thead><tr><th>Borrower</th><th>Phone</th><th>Loan</th><th>Method</th><th>Principal</th><th>Outstanding</th><th>Status</th></tr></thead><tbody>`;
+  rows.forEach(r=>{ html += `<tr><td>${r.borrowerName}</td><td>${r.phone}</td><td>${r.loanId}</td><td>${r.method}</td><td>${fmt(r.principal)}</td><td>${fmt(r.outstanding)}</td><td>${r.status}</td></tr>`; });
+  html += `</tbody></table>`;
+  document.getElementById('print-summary').innerHTML = html;
+  window.print();
+});
+
+// Calculator
+let calcMode = 'custom';
+document.getElementById('mode-custom').addEventListener('click', ()=>setCalcMode('custom'));
+document.getElementById('mode-dim').addEventListener('click', ()=>setCalcMode('dim'));
+function setCalcMode(mode){
+  calcMode = mode;
+  document.getElementById('mode-custom').classList.toggle('active', mode==='custom');
+  document.getElementById('mode-dim').classList.toggle('active', mode==='dim');
+  renderCalculator();
+}
+['calc-principal','calc-rate','calc-terms','calc-freq'].forEach(id=>{
+  document.getElementById(id).addEventListener('input', renderCalculator);
+  document.getElementById(id).addEventListener('change', renderCalculator);
+});
+function renderCalculator(){
+  const principal = parseFloat(document.getElementById('calc-principal').value)||0;
+  const rate = parseFloat(document.getElementById('calc-rate').value)||0;
+  const terms = Math.max(1, parseInt(document.getElementById('calc-terms').value)||1);
+  const freq = document.getElementById('calc-freq').value;
+  const freqLabel = { monthly:'month', weekly:'week', daily:'day' }[freq];
+  const freqDays = freqDaysMap[freq];
+  let totalInterest, totalPayable, installment, rowsHtml = '';
+  if(calcMode==='dim'){
+    installment = amortizedInstallment(principal, rate, terms);
+    totalPayable = installment*terms;
+    totalInterest = totalPayable - principal;
+    let balance = principal;
+    for(let i=1;i<=terms;i++){
+      const interestThis = balance*(rate/100);
+      const principalThis = installment - interestThis;
+      balance = Math.max(0, balance - principalThis);
+      const due = addDays(i*freqDays);
+      rowsHtml += `<tr><td>${i}</td><td>${fmtDate(due)}</td><td>${fmt(principalThis)}</td><td>${fmt(interestThis)}</td><td>${fmt(installment)}</td><td>${fmt(balance)}</td></tr>`;
+    }
+  } else {
+    totalInterest = principal*(rate/100)*terms;
+    totalPayable = principal + totalInterest;
+    installment = totalPayable/terms;
+    const principalPerPeriod = principal/terms;
+    const interestPerPeriod = totalInterest/terms;
+    let balance = totalPayable;
+    for(let i=1;i<=terms;i++){
+      balance -= installment;
+      const due = addDays(i*freqDays);
+      rowsHtml += `<tr><td>${i}</td><td>${fmtDate(due)}</td><td>${fmt(principalPerPeriod)}</td><td>${fmt(interestPerPeriod)}</td><td>${fmt(installment)}</td><td>${fmt(Math.max(0,balance))}</td></tr>`;
+    }
+  }
+  document.getElementById('calc-summary').innerHTML = `
+    <div class="stat" style="padding:12px 14px;"><div class="lbl" style="margin-bottom:5px;">Total payable</div><div class="val" style="font-size:18px;">${fmt(totalPayable)}</div></div>
+    <div class="stat" style="padding:12px 14px;"><div class="lbl" style="margin-bottom:5px;">Total interest</div><div class="val" style="font-size:18px; color:var(--terra-dark);">${fmt(totalInterest)}</div></div>
+    <div class="stat" style="padding:12px 14px; grid-column: span 2;"><div class="lbl" style="margin-bottom:5px;">Installment per ${freqLabel}</div><div class="val" style="font-size:18px; color:var(--sage-dark);">${fmt(installment)}</div></div>`;
+  document.getElementById('calc-schedule').innerHTML = rowsHtml;
+}
+
+// Export
+document.getElementById('export-all').addEventListener('click', ()=>{
+  try{
+    const wb = XLSX.utils.book_new();
+    const borrowerRows = [['ID','Name','Phone','Total Borrowed','Outstanding','Active Loans']];
+    borrowers.forEach(b=>{ const bl = loans.filter(l=>l.borrower===b.id); borrowerRows.push([b.id, b.name, b.phone, bl.reduce((s,l)=>s+l.principal,0), bl.reduce((s,l)=>s+outstanding(l),0), bl.filter(l=>l.status!=='Paid').length]); });
+    XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(borrowerRows), 'Borrowers');
+    const loanRows = [['Loan ID','Borrower','Method','Principal','Rate %','Terms','Frequency','Loan Date','Outstanding','Status','Next Due']];
+    loans.forEach(l=>loanRows.push([l.id, borrowerName(l.borrower), l.interestType, l.principal, l.rate, l.terms, l.frequency, l.loanDate, outstanding(l), l.status, fmtDate(addDays(dueInDays(l)))]));
+    XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(loanRows), 'Loans');
+    const paymentRows = [['Payment ID','Loan ID','Borrower','Capital','Interest','Total','Days Ago','Note']];
+    payments.forEach(p=>{ const l=loanById(p.loan); paymentRows.push([p.id, p.loan, l?borrowerName(l.borrower):'—', p.capitalPortion, p.interestPortion, p.capitalPortion+p.interestPortion, p.daysAgo, (p.capitalPortion+p.interestPortion===0)?'Missed payment':'']); });
+    XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(paymentRows), 'Payments');
+    const capRows = [['ID','Amount','Note','Days Ago']];
+    capitalEntries.forEach(c=>capRows.push([c.id, c.amount, c.note, c.daysAgo]));
+    XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(capRows), 'Capital History');
+    const wdRows = [['ID','Amount','Note','Days Ago']];
+    withdrawals.forEach(w=>wdRows.push([w.id, w.amount, w.note, w.daysAgo]));
+    XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(wdRows), 'Withdrawals');
+    const cfRows = [['Month','Cash In','Cash Out','Net']];
+    computeCashFlow().forEach(r=>cfRows.push([r.label, r.cashIn, r.cashOut, r.cashIn-r.cashOut]));
+    XLSX.utils.book_append_sheet(wb, XLSX.utils.aoa_to_sheet(cfRows), 'Cash Flow');
+    XLSX.writeFile(wb, 'TD-Microfinance-export.xlsx');
+    toast('Export downloaded 📊');
+  } catch(e){ toast('Export failed — your network may be blocking the spreadsheet library 😕'); }
+});
+
+// Backup / restore
+function snapshot(){
+  return { borrowers, loans, payments, capitalizations, withdrawals, capitalEntries, manualAdjustments, appSettings, borrowerSeq, loanSeq, paySeq, capSeq, witSeq, capEntrySeq, miSeq };
+}
+function csvCell(v){ return '"' + String(v).replace(/"/g,'""') + '"'; }
+function downloadFile(filename, content, mime){
+  const blob = new Blob([content], {type:mime});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a'); a.href = url; a.download = filename;
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+document.getElementById('backup-json').addEventListener('click', ()=>{
+  downloadFile('td-microfinance-backup.json', JSON.stringify(snapshot(), null, 2), 'application/json');
+  toast('Backup downloaded 💾');
+});
+document.getElementById('restore-input').addEventListener('change', e=>{
+  const file = e.target.files[0]; if(!file) return;
+  const reader = new FileReader();
+  reader.onload = ()=>{
+    try{
+      const d = JSON.parse(reader.result);
+      borrowers=d.borrowers||[]; loans=d.loans||[]; payments=d.payments||[];
+      capitalizations=d.capitalizations||[]; withdrawals=d.withdrawals||[]; capitalEntries=d.capitalEntries||[];
+      manualAdjustments=d.manualAdjustments||[]; appSettings=d.appSettings||{strictMode:false};
+      borrowerSeq=d.borrowerSeq||0; loanSeq=d.loanSeq||0; paySeq=d.paySeq||0; capSeq=d.capSeq||0; witSeq=d.witSeq||0; capEntrySeq=d.capEntrySeq||0; miSeq=d.miSeq||0;
+      renderAll();
+      toast('Backup restored 🌸');
+    } catch(err){ toast('Could not read that backup file 😕'); }
+  };
+  reader.readAsText(file);
+  e.target.value = '';
+});
+
+// Auto-save
+let saveTimer = null;
+const LS_KEY = 'td-microfinance-data';
+function applySnapshot(d){
+  borrowers=d.borrowers||[]; loans=d.loans||[]; payments=d.payments||[];
+  capitalizations=d.capitalizations||[]; withdrawals=d.withdrawals||[]; capitalEntries=d.capitalEntries||[];
+  manualAdjustments=d.manualAdjustments||[]; appSettings=d.appSettings||{strictMode:false};
+  borrowerSeq=d.borrowerSeq||0; loanSeq=d.loanSeq||0; paySeq=d.paySeq||0; capSeq=d.capSeq||0; witSeq=d.witSeq||0; capEntrySeq=d.capEntrySeq||0; miSeq=d.miSeq||0;
+}
+function setSaveStatus(state){
+  const dot = document.getElementById('save-dot');
+  const text = document.getElementById('save-text');
+  if(state==='saving'){ dot.classList.remove('warn'); text.textContent='Saving…'; }
+  else if(state==='saved'){ dot.classList.remove('warn'); text.textContent='Saved'; }
+  else { dot.classList.add('warn'); text.textContent='Auto-save unavailable here — use Backup to save your data'; }
+}
+async function saveState(){
+  setSaveStatus('saving');
+  const data = JSON.stringify(snapshot());
+  if(typeof window.storage !== 'undefined'){
+    try{ await window.storage.set(LS_KEY, data, false); setSaveStatus('saved'); return; } catch(e){}
+  }
+  try{ localStorage.setItem(LS_KEY, data); setSaveStatus('saved'); return; } catch(e){}
+  setSaveStatus('unavailable');
+}
+function queueSave(){ clearTimeout(saveTimer); saveTimer = setTimeout(saveState, 700); }
+async function loadState(){
+  if(typeof window.storage !== 'undefined'){
+    try{
+      const res = await window.storage.get(LS_KEY);
+      if(res && res.value){ applySnapshot(JSON.parse(res.value)); return; }
+    } catch(e){}
+  }
+  try{
+    const raw = localStorage.getItem(LS_KEY);
+    if(raw){ applySnapshot(JSON.parse(raw)); return; }
+  } catch(e){ setSaveStatus('unavailable'); }
+}
+
+function renderAll(){
+  rebuildCapitalizations();
+  recomputeStatuses();
+  renderScheduleModeUI();
+  renderDashboard();
+  renderBorrowers(document.getElementById('borrower-search').value);
+  renderLoanFilters();
+  renderLoans();
+  renderPaymentForm();
+  renderPaymentHistory();
+  renderCashFlow();
+  renderSummaryFilters();
+  renderSummary();
+  renderCalculator();
+  queueSave();
+}
+
+// Password lock
+const PW_HASH_KEY = 'td-microfinance-pwhash';
+async function sha256(text){
+  try{
+    const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+    return Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,'0')).join('');
+  } catch(e){ return null; }
+}
+function getStoredHash(){ try{ return localStorage.getItem(PW_HASH_KEY); } catch(e){ return null; } }
+function setStoredHash(h){ try{ localStorage.setItem(PW_HASH_KEY, h); } catch(e){} }
+let lockMode = 'enter';
+function showLockError(msg){
+  document.getElementById('lock-error').textContent = msg;
+  const card = document.querySelector('.lock-card');
+  card.classList.remove('lock-shake'); void card.offsetWidth; card.classList.add('lock-shake');
+}
+function startApp(){
+  document.getElementById('lock-screen').classList.add('hidden');
+  (async ()=>{ await loadState(); renderAll(); })();
+}
+function initLockScreen(){
+  const existingHash = getStoredHash();
+  const pwInput = document.getElementById('lock-pw');
+  const confirmInput = document.getElementById('lock-pw-confirm');
+  if(!existingHash){
+    lockMode = 'create';
+    document.getElementById('lock-title').textContent = 'Set up a password';
+    document.getElementById('lock-sub').textContent = 'This locks the app every time it\'s opened on this device. There is no recovery — please remember it.';
+    confirmInput.style.display = 'block';
+    document.getElementById('lock-submit').textContent = 'Set password';
+  } else {
+    lockMode = 'enter';
+    document.getElementById('lock-title').textContent = 'Welcome back';
+    document.getElementById('lock-sub').textContent = "Enter your password to open TD Microfinance Business.";
+    confirmInput.style.display = 'none';
+    document.getElementById('lock-submit').textContent = 'Unlock';
+  }
+  pwInput.value=''; confirmInput.value=''; document.getElementById('lock-error').textContent='';
+  pwInput.focus();
+}
+async function handleLockSubmit(){
+  const pw = document.getElementById('lock-pw').value;
+  if(!pw || pw.length < 4){ showLockError('Password must be at least 4 characters.'); return; }
+  if(lockMode === 'verify-then-change'){
+    const hash = await sha256(pw);
+    if(hash !== getStoredHash()){ showLockError('Incorrect password.'); document.getElementById('lock-pw').value=''; return; }
+    lockMode = 'set-new';
+    document.getElementById('lock-title').textContent = 'Choose a new password';
+    document.getElementById('lock-sub').textContent = 'This replaces your current password.';
+    document.getElementById('lock-pw-confirm').style.display = 'block';
+    document.getElementById('lock-submit').textContent = 'Save new password';
+    document.getElementById('lock-pw').value=''; document.getElementById('lock-pw-confirm').value=''; document.getElementById('lock-error').textContent='';
+    document.getElementById('lock-pw').focus();
+    return;
+  }
+  if(lockMode === 'set-new'){
+    const confirmPw = document.getElementById('lock-pw-confirm').value;
+    if(pw !== confirmPw){ showLockError('Passwords don\'t match.'); return; }
+    setStoredHash(await sha256(pw));
+    document.getElementById('lock-screen').classList.add('hidden');
+    document.getElementById('lock-forgot').style.display = 'block';
+    toast('Password changed 🔒');
+    return;
+  }
+  if(lockMode === 'create'){
+    const confirmPw = document.getElementById('lock-pw-confirm').value;
+    if(pw !== confirmPw){ showLockError('Passwords don\'t match.'); return; }
+    setStoredHash(await sha256(pw));
+    startApp();
+    return;
+  }
+  const hash = await sha256(pw);
+  if(hash === getStoredHash()){ startApp(); }
+  else { showLockError('Incorrect password — try again.'); document.getElementById('lock-pw').value=''; }
+}
+document.getElementById('lock-submit').addEventListener('click', handleLockSubmit);
+['lock-pw','lock-pw-confirm'].forEach(id=>{
+  document.getElementById(id).addEventListener('keydown', e=>{ if(e.key==='Enter') handleLockSubmit(); });
+});
+document.getElementById('change-password').addEventListener('click', ()=>{
+  document.getElementById('lock-screen').classList.remove('hidden');
+  lockMode = 'verify-then-change';
+  document.getElementById('lock-title').textContent = 'Confirm current password';
+  document.getElementById('lock-sub').textContent = 'Enter your current password to continue.';
+  document.getElementById('lock-pw-confirm').style.display = 'none';
+  document.getElementById('lock-submit').textContent = 'Continue';
+  document.getElementById('lock-forgot').style.display = 'none';
+  document.getElementById('lock-pw').value=''; document.getElementById('lock-error').textContent='';
+  document.getElementById('lock-pw').focus();
+});
+document.getElementById('lock-forgot').addEventListener('click', ()=>{
+  if(!confirmAction('Resetting will permanently erase your password AND all data saved on this device. Continue?')) return;
+  if(!confirmAction('Are you absolutely sure? This cannot be undone unless you have a Backup file.')) return;
+  try{ localStorage.removeItem(PW_HASH_KEY); localStorage.removeItem('td-microfinance-data'); } catch(e){}
+  borrowers=[]; loans=[]; payments=[]; capitalizations=[]; withdrawals=[]; capitalEntries=[]; manualAdjustments=[]; appSettings={strictMode:false};
+  borrowerSeq=0; loanSeq=0; paySeq=0; capSeq=0; witSeq=0; capEntrySeq=0; miSeq=0;
+  initLockScreen();
+});
+initLockScreen();
+
+// ── PWA: Register service worker for offline support & installability ──
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js')
+      .then(reg => console.log('SW registered:', reg.scope))
+      .catch(err => console.warn('SW registration failed:', err));
+  });
+}
+</script>
+</body>
+</html>
